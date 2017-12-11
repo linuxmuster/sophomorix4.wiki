@@ -14,11 +14,11 @@
 * **class**: umbrella term for **adminclass** and **teacherclass** (used in loops, ... )
 
 ## Configuration File Naming
-Configuration filenames consist of 3 parts, separated by dots:
+Configuration file names consist of 3 parts, separated by dots:
 
 `<school>.<what-to-configure>.<fileype>`
 
-Where `<school>` is the name of the school. On the default-school <school> is empty.
+Where `<school>` is the name of the school. On the default-school `<school>` is empty and the first dot omitted.
 This ensures, that there is no configuration file name double on a (multi-school-)server.
 
 Where `<what-to-configure>` can be:
