@@ -13,10 +13,23 @@
 * **teacherclass**: the class/group of teachers
 * **class**: umbrella term for **adminclass** and **teacherclass** (used in loops, ... )
 
-## Config File Naming
+## Configuration File Naming
 Config files consist of 3 parts, separated by dots
 
 `<school>.<what-to-configure>.<fileype>`
+
+Where `<school>` is the name of the school. On the default-school <school> is empty.
+This ensures, that there is no configuration file name double on a (multi-school-)server.
+
+Where `<what-to-configure>` can be:
+
+* sophomorix (global configuration)
+* school
+* students
+* teachers
+* devices
+* belwue (additional mailconfiguration for belwue)
+* ... more to come
 
 Where `<filetype>` can be:
 
