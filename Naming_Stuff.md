@@ -14,7 +14,7 @@
 * **class**: umbrella term for **adminclass** and **teacherclass** (used in loops, ... )
 
 ## Configuration File Naming
-Config files consist of 3 parts, separated by dots
+Configuration filenames consist of 3 parts, separated by dots:
 
 `<school>.<what-to-configure>.<fileype>`
 
