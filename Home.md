@@ -12,6 +12,8 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [Developer Configuration](https://github.com/linuxmuster/sophomorix4/wiki/Developer_Configuration)
 
+[External Mailservers](https://github.com/linuxmuster/sophomorix4/wiki/External_mail.md)
+
 [Testing](https://github.com/linuxmuster/sophomorix4/wiki/Testing)
 
 [Debugging Tools](https://github.com/linuxmuster/sophomorix4/wiki/Debugging_Tools)
