@@ -1,19 +1,19 @@
 This is the developer documentation of [sophomorix4](https://github.com/linuxmuster/sophomorix4)
 
-[JSON Objects](https://github.com/linuxmuster/sophomorix4/wiki/JSON-Objects.md)
+[JSON Objects](https://github.com/linuxmuster/sophomorix4/wiki/JSON-Objects)
 
-[sophomorixRole and sophomorixType](https://github.com/linuxmuster/sophomorix4/wiki/Role_Type.md)
+[sophomorixRole and sophomorixType](https://github.com/linuxmuster/sophomorix4/wiki/Role_Type)
 
-[Quota](https://github.com/linuxmuster/sophomorix4/wiki/Quota.md)
+[Quota](https://github.com/linuxmuster/sophomorix4/wiki/Quota)
 
-[Naming Stuff](https://github.com/linuxmuster/sophomorix4/wiki/Naming_Stuff.md)
+[Naming Stuff](https://github.com/linuxmuster/sophomorix4/wiki/Naming_Stuff)
 
-[Configuration for admin](https://github.com/linuxmuster/sophomorix4/wiki/Configuration.md)
+[Configuration for admin](https://github.com/linuxmuster/sophomorix4/wiki/Configuration)
 
-[Developer Configuration](https://github.com/linuxmuster/sophomorix4/wiki/Developer_Configuration.md)
+[Developer Configuration](https://github.com/linuxmuster/sophomorix4/wiki/Developer_Configuration)
 
 [External Mailservers](https://github.com/linuxmuster/sophomorix4/wiki/External_mail)
 
-[Testing](https://github.com/linuxmuster/sophomorix4/wiki/Testing.md)
+[Testing](https://github.com/linuxmuster/sophomorix4/wiki/Testing)
 
-[Debugging Tools](https://github.com/linuxmuster/sophomorix4/wiki/Debugging_Tools.md)
+[Debugging Tools](https://github.com/linuxmuster/sophomorix4/wiki/Debugging_Tools)
