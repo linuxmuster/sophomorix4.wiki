@@ -44,7 +44,23 @@ Theres only a Web Interface available at Belwue, no command line tools.
 * Download data from Belwue with: `sophomorix-mail --download-belwue-data`
 
 
-**3) See what must be done**
+**4) See what must be done**
 * Analyze the download with: `sophomorix-mail --analyze-belwue-data`
 * The files that you need for upload are in `/var/lib/sophomorix/mail/belwue/<school>/<school>.belwue.uploads`
 
+**5) Do it**
+
+* Login to the belwue user interface
+* Delete Mailboxes for users in `MAILBOXES_DELETE_<school>.belwue.multimailboxes-utf8.txt`
+  * Guide Follows ...
+* Upload the list of new Mailboxes: `MAILBOXES_ADD_<school>.belwue.multimailboxes-utf8.txt`
+  * Guide Follows ...
+* Look which Aliases you have to delete and why in: `ALIASES_DELETE_<school>.belwue.txt`
+  * Guide Follows ...
+* Look which Aliases you have to add and why in: `ALIASES_ADD_<school>.belwue.txt`
+  * Guide Follows ...
+* Create a maillist `<maillist-name>` as `admin` for each file: `MAILLIST_ADD_<school>.belwue.<maillist-name>.txt` and upload the file `MAILLIST_ADD_<school>.belwue.<maillist-name>.txt` as the members of `<maillist-name>`
+  * Guide Follows ...
+* Update the members of `<maillist-name>` with the file `MAILLIST_UPDATE_<school>.belwue.<maillist-name>.txt`
+  * These files are NOT YET created at the moment
+  * Guide Follows ...
