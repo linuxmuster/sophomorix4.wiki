@@ -20,12 +20,31 @@ Theres only a Web Interface available at Belwue, no command line tools.
 
 ### Belwue Setup
 
-1) Configure your school in   `/etc/linuxmuster/sophomorix/<school>/<school>.school.conf` to use belwue with the entry:
+**1) Configure your school** 
+
+* Edit `/etc/linuxmuster/sophomorix/<school>/<school>.school.conf` to use belwue with the entry:
 
 [school]
 
     MAILTYPE = belwue
 
-This will search for a file `/etc/linuxmuster/sophomorix/<school>/<school>.belwue.conf`
+* This will search for a configuration file `/etc/linuxmuster/sophomorix/<school>/<school>.belwue.conf`
 
-2) Use /usr `<school>.belwue.conf`
+**2) Configure Belwue Access** 
+
+* Use `/usr/share/sophomorix/config-templates/belwue.template.ini` as a template for `<school>.belwue.conf` and cofigure it.
+* In the ACCOUNT section set BASE and PASSWORD (for the admin account).
+* In the CONFIG section set  MAILBOX_CREATE=all (Create mailboxes for all users) or MAILBOX_CREATE=maillistmembers (create mailboxes only for users that are in a group where the maillist option is set to true in AD).
+* Test the config and see where data is saved with: `sophomorix-mail --config -j`
+
+**3) Test the connection**
+ 
+* Port 9010 must be open.
+* The download takes some time if you have a lot of Objects at Belwue.
+* Download data from Belwue with: `sophomorix-mail --download-belwue-data`
+
+
+**3) See what must be done**
+* Analyze the download with: `sophomorix-mail --analyze-belwue-data`
+* The files that you need for upload are in `/var/lib/sophomorix/mail/belwue/<school>/<school>.belwue.uploads`
+
