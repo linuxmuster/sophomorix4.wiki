@@ -64,3 +64,8 @@ There is only a Web Interface available at Belwue, no command line tools.
 * Update the members of `<maillist-name>` with the file `MAILLIST_UPDATE_<school>.belwue.<maillist-name>.txt`
   * These files are NOT YET created at the moment
   * Guide Follows ...
+
+**Further Configuration**
+* You can add additional mail adresses in other domains to a maillist in the following file:
+`/etc/linuxmuster/sophomorix/<school>/belwue/<school>-<maillist-name>.txt`
+  * one mail address per line (i.e. user@xyz.de)
