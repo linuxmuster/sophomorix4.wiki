@@ -10,7 +10,7 @@
 ## Administrative Accounts used by sophomorix
 
 * **`root`** The sophomorix scripts are run by `root`.
-* **`Administrator`** To access the Samba4 AD and SMB-shares that contain the file structure of the schools `sophomorix` needs to be the Samba(windows) `Administrator`. You type in a password for `Administrator` during Samba4 provisioning and save it in /etc/linuxmuster/sophomorix/.secrets/administrator (you are promted by `sophomorix` if it's not tere). If you use linuxmuster setup a random password is created/and saved  for `Administrator` during setup. You should never need to use this account because you should do everything with the `sophomorix`-scripts
+* **`Administrator`** To access the Samba4 AD and SMB-shares that contain the file structure of the schools `sophomorix` needs to be the Samba(windows) `Administrator`. You type in a password for `Administrator` during Samba4 provisioning and save it in /etc/linuxmuster/.secret/administrator (you are promted by `sophomorix` if it's not tere). If you use linuxmuster setup a random password is created/and saved  for `Administrator` during setup. You should never need to use this account because you should do everything with the `sophomorix`-scripts
 
 * **`global-admin`** (Choose a name) To have full access to the SMB-shares as a human user you need a `global administrator` which you can create with the command `sohomorix-admin`. Each `global administrator` is in the groups needed for full access to all SMB-shares of all schools. If you use linuxmuster setup a `global administrator` is created with the name `global-admin` and you are prompted for a password. This is the account you use to clean up SMB-shares by hand.
 
