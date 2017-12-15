@@ -1,29 +1,30 @@
 # Configuration file syntax
-* All configuration are in samba style (*.ini) syntax.
-* They contain sections in square brackets: `[section]`
-* If the sections contains a dot, the part before a dot creates a subsection:
+* All configuration files are in smb.conf style (i.e. *.ini) syntax.
+* The files contain sections in square brackets: `[section]`
+* A section contains one or more keys: `name=value`
+* Comments are allowed after keys and are denoted with `#`
+* If the section name contains a dot, the part before the first dot creates a subsection:
   
-  `[userfile.students.csv]` is section `userfile` with subsection `students.csv`
-* Comments are allowed and are denoted with `#`
-* Each key (like `SURNAME_CHARS` below) can be stated only once so:
+  `[userfile.students.csv]` means section `userfile` with subsection `students.csv`
+* Each name of a key (i. e. `SURNAME_CHARS` below) can be stated only once so:
    
-  A List of values is written comma separated after the key
+  A List of values must be written comma separated after the key name
   
   `LIST=bsz,abc,test`
 
-  Key Value pairs are written comma separated with the equal sign.
+  Key-Value pairs as values are written comma separated with the equal sign.
 
-  `KEY_VALUE=key1=value1,key2=value2` 
+  `KEY_NAME=key1=value1,key2=value2` 
 
-See the following example:
+All combined is shown in the following example:
 ```INI
   [userfile.students.csv]
           ENCODING=UTF8
           SURNAME_CHARS=6 # number of characters of the surname of the user
-          LIST=bsz,abc,test # Lists use one Key ans comma separated entries
-          KEY_VALUE=key1=value1,key2=value2 # This are Key/Value pairs
+          LIST=bsz,abc,test # Lists use one name and multiple comma separated values
+          KEY_NAME=key1=value1,key2=value2 # This are Key/Value pairs
 ```
-The `ENCODING`-line sets the Value of key `ENCODING` in section `userfile`, subsection `students.csv` to `UTF8`
+The line `ENCODING` sets the value of the key name `ENCODING` in section `userfile`, subsection `students.csv` to the value `UTF8`.
 
 
 # Configuration
