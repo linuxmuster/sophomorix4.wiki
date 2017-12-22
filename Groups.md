@@ -1,9 +1,15 @@
 # Groups and their sophomorixType
 
+## The different sophomorix-groups explained
+
+
+
+
 ## sophomorixType
 * every group created by `sophomorix` has an AD attribute `sophomorixType`.
+* The attribute `sophomorixType` is automatically assigned to the groups by sophomorix
 
-Groups:
+Overview of Group-Types created by sophomorix:
 
 | sophomorixType     | created for sophomorixRole/Type     | Description                    | Example                            |
 |--------------------|-------------------------------------|--------------------------------|------------------------------------|
