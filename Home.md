@@ -2,6 +2,10 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [JSON Objects](https://github.com/linuxmuster/sophomorix4/wiki/JSON-Objects)
 
+[Groups anr their sophomorixType](https://github.com/linuxmuster/sophomorix4/wiki/Groups)
+
+[Users and their sophomorixRole](https://github.com/linuxmuster/sophomorix4/wiki/Users)
+
 [sophomorixRole and sophomorixType](https://github.com/linuxmuster/sophomorix4/wiki/Role_Type)
 
 [Quota](https://github.com/linuxmuster/sophomorix4/wiki/Quota)
