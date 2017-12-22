@@ -1,9 +1,42 @@
 # Groups and their sophomorixType
 
-## The different sophomorix-groups explained
+## The different sophomorix group types explained:
 
+### adminclass
 
+* These are **admin**istration-software **class**es and are created when students are imported from a `<school>.students.csv`-file . 
+* The groupname ist the first field of the `<school>.students.csv`-file
+* For the school `<school>` they are prefixed with `<school>-`, to avoid name collisions with other schools.
+* For the `default-school` the prefix is omitted.
 
+### teacherclass
+
+* These is the group that is created when teachers are imported from a `<school>.teachers.csv`-file . 
+* The groupname ist forced to `<school>-teachers`.
+
+### project
+* These are addtional groups created by an administrator
+* project membership can largely be managed by teachers:
+  * sophomorixMembers
+  * sophomorixAdmins
+  * sophomorixMemberGroups
+  * sophomorixAdminGroups
+* The groupname of a project begings with `p_`
+* a project has a share directory with acces to its members
+* a project can provide additional quota:
+  * todo
+* a project can provide mail stuff:
+  * todo
+
+### sophomorix-group
+* These are addtional groups created by an administrator
+* Members are managed by an administrator ONLY
+* NO share directory 
+* The groupname can be anything
+* a sophomorix-group can provide additional quota:
+  * todo
+* a sophomorix-group can provide mail stuff:
+  * todo
 
 ## sophomorixType
 * every group created by `sophomorix` has an AD attribute `sophomorixType`.
