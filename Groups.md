@@ -1,22 +1,23 @@
 # Groups and their sophomorixType
 
-## The different sophomorix group types explained:
+## The important sophomorix group types explained:
 
-### adminclass
+### sophomorixType=adminclass
 
 * These are **admin**istration-software **class**es and are created when students are imported from a `<school>.students.csv`-file . 
 * The groupname ist the first field of the `<school>.students.csv`-file
 * For the school `<school>` they are prefixed with `<school>-`, to avoid name collisions with other schools.
 * For the `default-school` the prefix is omitted.
 
-### teacherclass
+### sophomorixType=teacherclass
 
 * These is the group that is created when teachers are imported from a `<school>.teachers.csv`-file . 
 * The groupname ist forced to `<school>-teachers`.
+* For the `default-school` the prefix is omitted.
 
-### project
+### sophomorixType=project
 * These are addtional groups created by an administrator
-* project membership can largely be managed by teachers:
+* project membership can be managed by admins of the project:
   * sophomorixMembers
   * sophomorixAdmins
   * sophomorixMemberGroups
@@ -24,21 +25,26 @@
 * The groupname of a project begings with `p_`
 * a project has a share directory with acces to its members
 * a project can provide additional quota:
-  * todo
+  * sohomorixAddQuota (increases quota on SMB-shares for members)
+  * sohomorixAddMailQuota (increases mail quota for members)
 * a project can provide mail stuff:
-  * todo
+  * sophomorixMailAlias (create mail alias for members)
+  * sophomorixMailList (create maillist for the group with members)
 
-### sophomorix-group
+### sophomorixType=sophomorix-group
 * These are addtional groups created by an administrator
 * Members are managed by an administrator ONLY
 * NO share directory 
 * The groupname can be anything
 * a sophomorix-group can provide additional quota:
-  * todo
+  * sohomorixAddQuota (increases quota on SMB-shares for members)
+  * sohomorixAddMailQuota (increases mail quota for members)
 * a sophomorix-group can provide mail stuff:
-  * todo
+  * sophomorixMailAlias (create mail alias for members)
+  * sophomorixMailList (create maillist for the group with members)
 
-## sophomorixType
+## Overview of all groups and their sophomorixType
+
 * every group created by `sophomorix` has an AD attribute `sophomorixType`.
 * The attribute `sophomorixType` is automatically assigned to the groups by sophomorix
 
