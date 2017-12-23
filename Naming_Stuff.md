@@ -10,7 +10,7 @@
 
 ## Name prefixes
 
-* Name prefixes are <school->
+* Name prefixes are `<school->`, i.e an `adminclass` `7a` in school `abc` is named `abc-7a`
 * They are prefixed ONLY when name collisions are possible:
   * `group` names
     * prefixed in groupnames (same adminclass in different schools possible)
