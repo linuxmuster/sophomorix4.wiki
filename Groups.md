@@ -22,7 +22,7 @@
   * sophomorixAdmins
   * sophomorixMemberGroups
   * sophomorixAdminGroups
-* The groupname of a project begings with `p_`
+* The groupname of a project is forced to begin with `p_`
 * a project has a share directory with acces to its members
 * a project can provide additional quota:
   * sohomorixAddQuota (increases quota on SMB-shares for members)
@@ -35,7 +35,7 @@
 * These are addtional groups created by an administrator
 * Members are managed by an administrator ONLY
 * NO share directory 
-* The groupname can be anything
+* The groupname can be anything, but not allowed to begin with `p_` (reserved for projects)
 * a sophomorix-group can provide additional quota:
   * sohomorixAddQuota (increases quota on SMB-shares for members)
   * sohomorixAddMailQuota (increases mail quota for members)
