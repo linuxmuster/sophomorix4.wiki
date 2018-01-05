@@ -32,7 +32,8 @@ Create them with `sohomorix-admin`.
 
 * **adminclass**: class/group from school administration software
 * **teacherclass**: the class/group of teachers
-* **class**: umbrella term for **adminclass** and **teacherclass** (used in loops, ... )
+* **extraclass**: class/group from `<school->extraclasses.csv`-files
+* **class**: umbrella term for **adminclass/teacherclass/extraclass** (used in loops, ... )
 
 ## Configuration File Naming
 Configuration file names consist of 3 parts, separated by dots:
