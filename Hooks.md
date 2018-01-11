@@ -16,7 +16,7 @@ For Scripts the following rules apply:
 * The `<scriptname>` must end with `a-zA-Z0-9`. Other names are ignored (i.E. Editor backups)
 * If there are multiple scripts in a directory, they are run in ascibetically order. So `002-script` is run after `001-script`.
 * The scripts are run as the last thing, so that sophomorix can continue without delay.
-* The scripts are run in the background. `STDOUT` and `STDERR` are both logged in one log file per script (appended)
+* The scripts are run in the background (nor sure yet!!!???). `STDOUT` and `STDERR` are both logged in one log file per script (appended)
 * The scripts are NOT run when 0 users are added/updated/killed
 * You must decide if you need a global script or school script:
   * Global scripts are called with no Parameter (they should handle ALL users)
