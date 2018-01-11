@@ -2,17 +2,19 @@
 
 Hooks can be used to run your own scripts after users are added/updated/killed with sophomorix-add/sophomorix-update/sophomorix-kill.
 
-To find out in which directory sophomorix expects your scripts and to run them initially for debugging, use `sophomorix-hook`:
+To find out in which directory sophomorix expects your scripts and to run them initially, use `sophomorix-hook`:
 
 For example:
 
  * `sophomorix-hook --update`           to see which scripts would be run
  * `sophomorix-hook --update --run`     to run the scripts
 
+`sophomorix-hook` is what you need to debug your scripts. How they are called where the output is logged, ... It shows what is actually done. Even if this wiki page should be outdated.
+
 For Scripts the following rules apply:
 * The script must be executable 
-* The scriptname must end with `a-zA-Z0-9`. Other names are ignored (i.E. Editor backups)
-* If there are multiple scripts, they are run in ascibetically order. So `002-script` is run after `001-script`.
+* The `<scriptname>` must end with `a-zA-Z0-9`. Other names are ignored (i.E. Editor backups)
+* If there are multiple scripts in a directory, they are run in ascibetically order. So `002-script` is run after `001-script`.
 * The scripts are run as the last thing, so that sophomorix can continue without delay.
 * The scripts are run in the background. `STDOUT` and `STDERR` are both logged in one log file per script (appended)
 * The scripts are NOT run when 0 users are added/updated/killed
@@ -25,4 +27,3 @@ For Scripts the following rules apply:
   * The following files might be interesting for you:
     * todo
     * todo
-* It is a good idea, that a school script is working only on users of this school. You must decide what you script must do, when a user is moved FROM another school TO you school OR moved FROM your school TO another school
