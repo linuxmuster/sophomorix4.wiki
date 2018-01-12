@@ -19,13 +19,13 @@ For Scripts the following rules apply:
 * The scripts are run in the background (nor sure yet!!!???). `STDOUT` and `STDERR` are both logged in one log file per script (appended)
 * The scripts are NOT run when 0 users are added/updated/killed
 * You must decide if you need a global script or school script:
-  * Global scripts are called with the <epoch> Parameter (they should handle ALL users)
-  * School scripts are called with the parameters <epoch> <school> (they should handle ONLY users of this school)
+  * Global scripts are called with the `<epoch>` parameter (they should handle ALL users)
+  * School scripts are called with the parameters `<epoch> <school>` (they should handle ONLY users of this school)
   * You also need to decide what you script must do, when a user is moved FROM another school TO your school OR moved FROM your school TO another school.
 * Your scripts should be designed to run multiple times without falling on their noses.
 * If you need to know, which user was modified, you must parse logfiles
   * The following files might be interesting for you:
-    * /var/log/sophomorix/userlog/user-add.log  (one line per user addition)
-    * /var/log/sophomorix/userlog/user-update.log (one or more lines per user update)
-    * /var/log/sophomorix/userlog/user-kill.log (one line per user deletion)
+    * `/var/log/sophomorix/userlog/user-add.log`  (one line per user addition)
+    * `/var/log/sophomorix/userlog/user-update.log` (one or more lines per user update)
+    * `/var/log/sophomorix/userlog/user-kill.log` (one line per user deletion)
   * parse the appropriate logfile, and find the users added/updated/killed this time by the unix epoch (first parameter of the script, second entry in a logline)
