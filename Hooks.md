@@ -28,4 +28,4 @@ For Scripts the following rules apply:
     * `/var/log/sophomorix/userlog/user-add.log`  (one line per user addition)
     * `/var/log/sophomorix/userlog/user-update.log` (one or more lines per user update)
     * `/var/log/sophomorix/userlog/user-kill.log` (one line per user deletion)
-  * parse the appropriate logfile, and find the users added/updated/killed this time by the unix epoch (first parameter of the script, second entry in a logline)
+  * Parse the appropriate logfile, and find the users added/updated/killed this time by the unix epoch (first parameter of the script, second entry in a logline)
