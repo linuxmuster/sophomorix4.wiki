@@ -20,6 +20,8 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [External Mailservers](https://github.com/linuxmuster/sophomorix4/wiki/External_mail)
 
+[Time](https://github.com/linuxmuster/sophomorix4/wiki/Time)
+
 [Testing](https://github.com/linuxmuster/sophomorix4/wiki/Testing)
 
 [Debugging Tools](https://github.com/linuxmuster/sophomorix4/wiki/Debugging_Tools)
