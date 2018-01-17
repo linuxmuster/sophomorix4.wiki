@@ -16,6 +16,6 @@ All the 4 above timestamps:
   * logfile entries ("TIMESTAMP_LOG")
   * time calculations ("EPOCH")
 * do stay the same throughout the run time of a script so that filenames, AD entries, ... created within a run of a script use the same time
-  * The two exeptions exists:
+  * Two exeptions exists, when another time is used:
     * When a script ends, the exact end time is logged 
     * When an (unexpected) exit is done, the exact exit time is logged (if the exit is gracefully)
