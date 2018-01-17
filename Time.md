@@ -2,12 +2,12 @@
 
 `sophomorix` reads the local time with the system command `date` into the sophomorix_configuration hash:
 
+```INI
  "DATE"->"LOCAL"-> "TIMESTAMP_FILE" : "2018-01-17_13-30-24"`
-
-`                    "EPOCH" : 1516192224`
-                    `"TIMESTAMP_LOG" : "2018-01-17 13:30:24"`
-                    `"TIMESTAMP_AD" : "20180117133024.0Z"`
-
+                   "EPOCH" : 1516192224
+                   "TIMESTAMP_LOG" : "2018-01-17 13:30:24"
+                   "TIMESTAMP_AD" : "20180117133024.0Z"
+```
 All the 4 above timestamps:
 * are exactly the same to the second
 * are used in scripts for:
