@@ -1,20 +1,21 @@
 # Time
 
-sophomorix reads the localtime with the system command date in the sophomorix_configuration:
+`sophomorix` reads the local time with the system command `date` into the sophomorix_configuration hash:
 
-  "DATE"->"LOCAL"-> "TIMESTAMP_FILE" : "2018-01-17_13-30-24"
-                    "EPOCH" : 1516192224
-                    "TIMESTAMP_LOG" : "2018-01-17 13:30:24"
-                    "TIMESTAMP_AD" : "20180117133024.0Z"
+ "DATE"->"LOCAL"-> "TIMESTAMP_FILE" : "2018-01-17_13-30-24"`
+
+`                    "EPOCH" : 1516192224`
+                    `"TIMESTAMP_LOG" : "2018-01-17 13:30:24"`
+                    `"TIMESTAMP_AD" : "20180117133024.0Z"`
 
 All the 4 above timestamps:
-
-are exactly the same  
-are used in scripts for:
-dirnames/filenames ("TIMESTAMP_FILE")
-samba 4 AD entries ("TIMESTAMP_AD")
-Logfile entries ("TIMESTAMP_LOG")
-time calculations ("EPOCH")
-do stay the same throught the run of a script so that filenames, AD entries, ... created within a run of a script are connected by this time
-The two exeptions exists:
-When logging a script end or (unexpected) exit, the end/exit time is logged to be able to calculate script duration
+* are exactly the same to the second
+* are used in scripts for:
+  * dirnames/filenames ("TIMESTAMP_FILE")
+  * samba 4 AD entries ("TIMESTAMP_AD")
+  * logfile entries ("TIMESTAMP_LOG")
+  * time calculations ("EPOCH")
+* do stay the same throughout the run time of a script so that filenames, AD entries, ... created within a run of a script use the same time
+  * The two exeptions exists:
+    * When a script ends, the exact end time is logged 
+    * When an (unexpected) exit is done, the exact exit time is logged (if the exit is gracefully)
