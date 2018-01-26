@@ -9,6 +9,10 @@
 * For the school `<school>` they are prefixed with `<school>-`, to avoid name collisions with other schools.
 * For the `default-school` the prefix is omitted.
 
+### sophomorixType=extralass
+
+* These are additional classes imported from a `<school>.extraclasses.csv`-file . 
+
 ### sophomorixType=teacherclass
 
 * These is the group that is created when teachers are imported from a `<school>.teachers.csv`-file . 
