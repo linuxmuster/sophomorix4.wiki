@@ -46,8 +46,11 @@ Reemerging users ar activated to status A.
 are handled by `sophomorix-user` (Cyan arrows):
 
 
-  * Enabling a user
-`sophomorix-user -u <user> -E` enables a user. To activate a user temporarily (`sophomorix-check` will tolerate him)
+  **Enabling a user**
+
+`sophomorix-user -u <user> -E` enables a user. 
+
+To activate a user temporarily (`sophomorix-check` will tolerate him)
 
   
     Sperren eines Users:
