@@ -13,19 +13,33 @@ are handled by `sophomorix-add`  and `sophomorix-update` (Yellow arrows):
 
 ### Creating users:
 
+  **Status U**
 
-        Status U: Ein User der in den Konfigurationsdateien steht und mit sophomorix-add angelegt wurde.
-        Status S: Ein User der mit sophomorix-check –injectline <Datei>:<Zeile> und sophomorix-add angelegt wurde. Dies ermöglicht z.B. eine Selbstanmeldung eines Users mit der Schulkonsole.
+A user from files/`–injectline` and created by `sophomorix-add`
+
+  **Status S** 
+
+A user created with the option  `–injectline <File>:<Line>`.
 
 ### Missing users in files or given with option `–injectline`:
 
-        Status T: Ein User der in den Dateien bzw. –injectline fehlt wird von sophomorix-check/sophomorix-update auf T gesetzt wurde. Er kann sich weiterhin einloggen.
-        Status D: Ein User der in den Dateien bzw. –injectline fehlt wird nach dem konfigurierbaren Tolerations-Zeitraum von sophomorix-check/sophomorix-update auf D gesetzt. Er kann sich ncht mehr einloggen.
-        Status R: Ein User der in den Dateien bzw. –injectline fehlt wird nach dem konfigurierbaren Deaktivierungs-Zeitraum von sophomorix-check/sophomorix-update auf R gesetzt. Er kann mit sophomorix-kill gelöscht werden.
+  **Status T**
+
+A user that is not anymore in files/`–injectline` will be set my `sophomorix-check/sophomorix-update` to status T(tolerated). Logins are still allowed.
+ 
+  **Status D**
+
+A user that is not anymore in files/`–injectline` will be set after the configurable toleration time to status D(deactivation). Logins are not allowed anymore.
+
+  **Status R**
+
+A user that is not anymore in files/`–injectline` and has the status T will be set after the configurable deactivation time to status R(removable). Th user can be deleted with `sophomorix-kill`.
 
 ### Reemerging users in files or given with option  `–injectline`:
 
-        Status A: Wiederauftauchende user werden von sophomorix-check/sophomorix-update wieder aktiviert.
+  **Status A**
+
+Reemerging users ar activated to status A.
 
 ## Manual statii 
 
