@@ -43,11 +43,13 @@ Reemerging users ar activated to status A.
 
 ## Manual statii 
 
-Außerdem können User mit sophomorix-user von Hand in jeden Status versetzt werden. Die üblicherweise notwendigen Status sind mit dunkelcyan-Pfeilen angegeben:
+are handled by `sophomorix-user` (Cyan arrows):
 
-    Freischalten eines Users:
-        sophomorix-user -u <user> -E schaltet ein user vorübergehend frei.
-        Beispiel: Ein user der lange nicht in den Schuldateien ist, aber am Unterricht teilnimmt (Berufsschule: Betriebswechsel mit verzögerter Wiederanmeldung).
+
+  * Enabling a user
+`sophomorix-user -u <user> -E` enables a user. To activate a user temporarily (`sophomorix-check` will tolerate him)
+
+  
     Sperren eines Users:
         sophomorix-user -u <user> -L sperrt einen User. Der User bleibt trotzdem im automatischen Kreislauf und wird bis zu Löschen weitertransportiert. Jedoch wird er NICHT automatisch wieder aktiviert.
         Beispiel: Strafmaßnahme Computerverbot. Sollte der User vergessen werden, wird er irgedwann trotzdem gelöscht.
