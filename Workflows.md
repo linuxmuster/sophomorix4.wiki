@@ -52,16 +52,30 @@ are handled by `sophomorix-user` (Cyan arrows):
 
 To activate a user temporarily (`sophomorix-check` will tolerate him)
 
-  
-    Sperren eines Users:
-        sophomorix-user -u <user> -L sperrt einen User. Der User bleibt trotzdem im automatischen Kreislauf und wird bis zu Löschen weitertransportiert. Jedoch wird er NICHT automatisch wieder aktiviert.
-        Beispiel: Strafmaßnahme Computerverbot. Sollte der User vergessen werden, wird er irgedwann trotzdem gelöscht.
-    Löschen eines Users:
-        sophomorix-user -u <user> -K markiert einen User als löschbar. In diesem löschbaren, deaktivierten Zustand bleibt der user. Er wird von sophomorix-check/sophomorix-update nicht wieder automatisch aktiviert.
-        Beispiel: Lehrer der mit falschen Loginnamen angegt wurde.
-    Einfrieren eines Users:
-        sophomorix-user -u <user> -F friert einen Useraccount ein. In diesem deaktivierten Zustand bleibt der dauerhaft.
-        Beispiel: Lehrer im Auslandsschuldienst der wahrscheinlich wieder kommt, aber keinen Zugang braucht.
-    Erhalten eines Users:
-        sophomorix-user -u <user> -P sorgt dafür dass ein Useraccount benützbar erhalten bleibt.
-        Beispiel: Schüler der die Hompage der Schule betreut und seinen Account auch nach ausscheiden aus der Schule weiter benützen können soll.
+  **Locking a user**
+
+`sophomorix-user -u <user> -L` locks a user. 
+
+The user remains in the workflow, is tolerated, locked and killed, but NOT activated.
+
+This can be as a penalty measure for a user. The user will be deleted if forgotten  
+
+  **Deleting a user**     
+   
+`sophomorix-user -u <user> -K` marks a user as killable.
+
+The user remains in this state, until killed by `sophomorix-kill`. He is not going to be activated by `sophomorix-check/sophomorix-update`
+
+This can be used to delete a user.
+
+  **Freezing a user**     
+
+`sophomorix-user -u <user> -F` freezes a user account.
+
+The user remains in that state. This can be used to disable u user that will be coming back any time.
+
+  **Keep a user permanently**
+    
+`sophomorix-user -u <user> -P` makes a user account permanent.
+
+This can be used for a user that leaves the school, but still needs it account.
