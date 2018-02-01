@@ -1,5 +1,8 @@
 # Workflow of synchronisation user files
 
+The figure below shows the user workflow (since 13.1.2017) 
+
+![](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
 
 # Workflow of user status
 
