@@ -31,7 +31,20 @@ Now you have the registered file on the server.
 
 ## Step 1B) Register the file (Magenta in the figure)
 
-## Step 2) Check the files with sophomorix-check (Dark Green in the figure)
+## Step 2) Check the registered files (Dark Green in the figure)
+
+This is done with the command:
+
+`sophomorix-check`
+
+Doing:
+* Reading users and other Data from AD (into RAM)
+* Recoding the files to UTF8
+* Plausibility tests
+* Finding users that exist already -> changes to `sophomorix.update`
+* Adding users to add to `sophomorix.add`
+* Adding users that can be deleted permanently to `sophomorix.kill`
+* NOTHING is changed in AD/filesystem during this step
 
 ## Step 3) Update the server (AD, Filesystem, ...)
  
