@@ -4,7 +4,7 @@ The figure below shows the user workflow (since 13.1.2017)
 
 ![Workflow](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
 
-Step 1A) Bring your file on the server (Cyan in the figure)
+## Step 1A) Bring your file on the server (Cyan in the figure)
 
 There are 3 diffent ways (from top down in the figure)
 
@@ -16,7 +16,7 @@ There are 3 diffent ways (from top down in the figure)
     * select columns (Class, Surname, Firstname, Birthdate und Unid(optional), Wishlogin(optional))
     * select custom columns (this is s future feature)
     * change order of columns
-    * NO nodifications of file-lines
+    * NO modifications of file-lines
     * No encoding change
   * Temporary save the file 
   * Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
@@ -28,6 +28,18 @@ There are 3 diffent ways (from top down in the figure)
 * Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
    
 Now you have the registered file on the server.
+
+## Step 1B) Register the file (Magenta in the figure)
+
+## Step 2) Check the files with sophomorix-check (Dark Green in the figure)
+
+## Step 3) Update the server (AD, Filesystem, ...)
+ 
+This is done with the following commands:
+
+* `sophomorix-add` creates users from the file `sophomorix.add`
+* `sophomorix-update` updates existing users from the file `sophomorix.update`
+* `sophomorix-kill` removes users from the file `sophomorix.kill` permanently
 
 
 # Workflow of user status
