@@ -4,7 +4,7 @@ The figure below shows the user workflow (since 13.1.2017)
 
 ![Workflow](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
 
-Step 1A) Export-Datei auf den Server bringen (Cyan in the figure)
+Step 1A) Bring your file on the server (Cyan in the figure)
 
 There are 3 diffent ways (from top down in the figure)
 
