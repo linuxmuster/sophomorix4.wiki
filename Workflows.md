@@ -2,6 +2,36 @@
 
 The figure below shows the user workflow (since 13.1.2017) 
 
+Step 1A) Export-Datei auf den Server bringen (Cyan in the figure)
+
+There are 3 diffent ways (from top down in the figure)
+
+1. Upload with Webui + Human Filter (Webui)
+* The Human filter allows selections and changes in order of columns
+* Webui does the following:
+  * Read file in RAM
+  * Use Human Filter:
+    * select columns (Class, Surname, Firstname, Birthdate und Unid(optional), Wishlogin(optional))
+    * select custom columns (this is s future feature)
+    * change order of columns
+    * NO nodifications of file-lines
+    * No encoding change
+  * Temporary save the file 
+  * Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
+2. Upload with Webui
+* Temporary save the file 
+* Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
+3. Linux CLI
+
+   
+  
+    Konsole: Kopieren der Datei mit z.B. scp
+        Irgendwo temporär auf den Server legen unter korrektem Namen
+        Von Hand: Aufruf von sophomorix-newfile schule.students.csv (siehe nächster Schritt 1B)
+
+Nun liegt die Exportdatei irgendwo auf dem Server.
+
+
 ![](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
 
 # Workflow of user status
