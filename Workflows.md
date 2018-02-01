@@ -30,8 +30,6 @@ There are 3 diffent ways (from top down in the figure)
 Now you have the registered file on the server.
 
 
-![](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
-
 # Workflow of user status
 
 The following user statii exist:
