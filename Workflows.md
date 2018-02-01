@@ -2,6 +2,8 @@
 
 The figure below shows the user workflow (since 13.1.2017) 
 
+![Workflow](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
+
 Step 1A) Export-Datei auf den Server bringen (Cyan in the figure)
 
 There are 3 diffent ways (from top down in the figure)
@@ -22,14 +24,10 @@ There are 3 diffent ways (from top down in the figure)
 * Temporary save the file 
 * Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
 3. Linux CLI
-
+* Copy the file temporary on the server (i.e. using scp)
+* Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
    
-  
-    Konsole: Kopieren der Datei mit z.B. scp
-        Irgendwo temporär auf den Server legen unter korrektem Namen
-        Von Hand: Aufruf von sophomorix-newfile schule.students.csv (siehe nächster Schritt 1B)
-
-Nun liegt die Exportdatei irgendwo auf dem Server.
+Now you have the registered file on the server.
 
 
 ![](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
