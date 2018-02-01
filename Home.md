@@ -2,6 +2,8 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [JSON Objects](https://github.com/linuxmuster/sophomorix4/wiki/JSON-Objects)
 
+[Workflows](https://github.com/linuxmuster/sophomorix4/wiki/Workflows)
+
 [SMB-Shares and their Type](https://github.com/linuxmuster/sophomorix4/wiki/SMB_Shares)
 
 [Groups and their sophomorixType](https://github.com/linuxmuster/sophomorix4/wiki/Groups)
