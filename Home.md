@@ -10,7 +10,7 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [Users and their sophomorixRole](https://github.com/linuxmuster/sophomorix4/wiki/Users)
 
-[Devicess and their sophomorixRole](https://github.com/linuxmuster/sophomorix4/wiki/Devices)
+[Devices and their sophomorixRole](https://github.com/linuxmuster/sophomorix4/wiki/Devices)
 
 [Quota](https://github.com/linuxmuster/sophomorix4/wiki/Quota)
 
