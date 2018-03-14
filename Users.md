@@ -2,7 +2,7 @@
 
 
 ## sophomorixRole
-* every user/computer created by `sophomorix` has an AD attribute `sophomorixRole`.
+* every user created by `sophomorix` has an AD attribute `sophomorixRole`.
 
 Existing Roles:
 
@@ -11,7 +11,6 @@ Existing Roles:
 | teacher              | Teacher with administrative acces to students  |                                                     
 | student              | student                                        |                                                                
 | examuser             | user in an exam                                |                                                                   
-| computer             | The windows account ($account)                 |                                                                        
 | globaladministrator  | Administrator, access to all schools           |                                  
 | schooladministrator  | Administrator access to one school             |                                    
 | globalbinduser       | user for a bind to AD to access all schools    |                              
