@@ -1,5 +1,8 @@
 # Devices and their sophomorixRole
 
+At the moment, the `sophomorixRole` for devices is used only for display purposes (show all printers, ...). 
+Later it might be used for other purposes (remote screen access only to computers with the role `classroom-studentcomputer`, ...)
+
 Every line in `<school.>devices.csv` leads to a device that is reflected by the following in AD:
 * For every device: A dnsNode (and a dnsZone)
 * If the `account_flag` (Field 10 in `<school.>devices.csv`) is set to `1`:
