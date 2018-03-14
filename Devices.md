@@ -7,7 +7,7 @@ Every line in `<school.>devices.csv` leads to a device that is reflected by the 
   * If `sophomorixRole` (Field 15 in `<school.>devices.csv`) is set to a valid `sophomorixRole`, then this role ist used.
 
 ## sophomorixRole
-* If the device is created by `sophomorix` with an computer account (objectclass=computer), then it has an AD attribute `sophomorixRole`.
+* If the device is created by `sophomorix` with a computer account (objectclass=computer), then it has an AD attribute `sophomorixRole`.
 
 Existing Roles:
 
