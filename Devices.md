@@ -11,12 +11,17 @@ Every line in `<school.>devices.csv` leads to a device that is reflected by the 
 
 Existing Roles:
 
-| sophomorixRole       | Description                                    |
-|----------------------|------------------------------------------------|
-| otherdevice          | This is the default                            |
-| computer ???         | The windows account ($account) ???             |
-| server               | Its a server                                   |
-| printer              | Its a printer                                  |
+| sophomorixRole            | Description                                      |
+|---------------------------|--------------------------------------------------|
+| otherdevice               | This is the default                              |
+| staffcomputer             |  Computers in janitor rooms etc.                 |
+| server                    | Its a server                                     |
+| printer                   | Its a printer                                    |
+| classroom-teachercomputer | Computer in a classroom for teachers             |
+| classroom-studentcomputer | Computer in a classroom for students             |
+| faculty-teachercomputer   | Computer in a faculty room (teacher access only) |
+
+
 
 
 Proposed Roles:
