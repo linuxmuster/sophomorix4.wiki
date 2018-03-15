@@ -6,11 +6,8 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [SMB-Shares and their Type](https://github.com/linuxmuster/sophomorix4/wiki/SMB_Shares)
 
-[Groups and their sophomorixType](https://github.com/linuxmuster/sophomorix4/wiki/Groups)
+[objectClasses and their sophomorixType/sophomorixRole](https://github.com/linuxmuster/sophomorix4/wiki/objectClasses)
 
-[Users and their sophomorixRole](https://github.com/linuxmuster/sophomorix4/wiki/Users)
-
-[Devices and their sophomorixRole](https://github.com/linuxmuster/sophomorix4/wiki/Devices)
 
 [Quota](https://github.com/linuxmuster/sophomorix4/wiki/Quota)
 
