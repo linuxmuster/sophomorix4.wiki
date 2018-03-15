@@ -32,13 +32,13 @@ The line `ENCODING` sets the value of the key name `ENCODING` in section `userfi
 ## Global Configuration
 see the example here :
 
-[sophomorix.ini](https://github.com/linuxmuster/sophomorix4/blob/xenial/sophomorix-samba/config-template/sophomorix.conf.template.ini)
+[sophomorix.ini](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-template/sophomorix.conf.template.ini)
 
 
 ## School Configuration
 
 see the example here :
 
-[school.ini](https://github.com/linuxmuster/sophomorix4/blob/xenial/sophomorix-samba/config-template/school.conf.template.ini)
+[school.ini](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-template/school.conf.template.ini)
 
 
