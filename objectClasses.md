@@ -2,7 +2,7 @@
 
 This diagram shows which files/commands create AD Objects, and what sophomorixRoles can be attributed to the objectClass:
 
-
+![Workflow](https://github.com/linuxmuster/sophomorix4/blob/bionic/development/naming.png)
 
 # Devices and their sophomorixRole
 
