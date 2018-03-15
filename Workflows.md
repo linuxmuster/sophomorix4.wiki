@@ -2,7 +2,7 @@
 
 The figure below shows the user workflow (since 13.1.2017) 
 
-![Workflow](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/workflow.png)
+![Workflow](https://github.com/linuxmuster/sophomorix4/blob/bionic/development/workflow.png)
 
 ## Step 1A) Bring your file on the server (Cyan in the figure)
 
@@ -59,7 +59,7 @@ This is done with the following commands:
 
 The following user statii exist:
 
-![Worflow](https://github.com/linuxmuster/sophomorix4/blob/xenial/development/user-workflow.png)
+![Worflow](https://github.com/linuxmuster/sophomorix4/blob/bionic/development/user-workflow.png)
 
 ## Automatic statii 
 
