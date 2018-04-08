@@ -5,9 +5,8 @@
 * At: http://pen.iana.org/pen/PenApplication.page
 * PEN: 47512
 * Organization Name: linuxmuster.net e.V.
-* Contact E-mail: ***
-* Contact Name: ***
-* see: http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers
+* Contact E-mail and Contact Name see: 
+  * http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers
 * update the contact at: http://pen.iana.org/pen/PenModification.page
 * For questions: iana-pen@iana.org
 
