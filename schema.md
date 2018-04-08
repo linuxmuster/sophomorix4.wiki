@@ -9,7 +9,43 @@
   * http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers
 * update the contact at: http://pen.iana.org/pen/PenModification.page
 * For questions: iana-pen@iana.org
+* This includes the following OID's:
+  * 1.3.6.1.4.1.47512.1... (sophomorix)
+  * 1.3.6.1.4.1.47512.2... (linbo? ...)
+  * 1.3.6.1.4.1.47512.3...
 
+# Schema attributes:
+* The files that configure the schema can be found here: 
+  * https://github.com/linuxmuster/sophomorix4/tree/bionic/sophomorix-samba/schema
+* Show the attributes on an installed server:
+  * All sophomorix attributes `sophomorix-samba --show-sophomorix-attributes`
+  * One attribute in detail: `sophomorix-samba --show-attribute <attribute>`
+## Special attributes
+### For use by an experienced administrator for her own purpose:
+  * sophomorixCustom1  (SingleValue)                                        
+  * sophomorixCustom2  (SingleValue)                                         
+  * sophomorixCustom3  (SingleValue)                                          
+  * sophomorixCustom4  (SingleValue)                                          
+  * sophomorixCustom5  (SingleValue)                                          
+  * sophomorixCustomMulti1  (MultiValue)                                    
+  * sophomorixCustomMulti2  (MultiValue)                                      
+  * sophomorixCustomMulti3  (MultiValue)                                      
+  * sophomorixCustomMulti4  (MultiValue)                                      
+  * sophomorixCustomMulti5  (MultiValue)      
+  ### For use by sophomorix/linuxmuster developers ONLY:
+  * sophomorix1  (SingleValue)                                        
+  * sophomorix2  (SingleValue)                                         
+  * sophomorix3  (SingleValue)                                          
+  * sophomorix4  (SingleValue)                                          
+  * sophomorix5  (SingleValue)                                          
+  * sophomorixIntrinsicMulti1  (MultiValue)                                    
+  * sophomorixIntrinsicMulti2  (MultiValue)                                      
+  * sophomorixIntrinsicMulti3  (MultiValue)                                      
+  * sophomorixIntrinsicMulti4  (MultiValue)                                      
+  * sophomorixIntrinsicMulti5  (MultiValue)      
+     
 
 
 # Open questions
+
+* Replication of schema to another server?
