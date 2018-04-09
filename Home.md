@@ -28,4 +28,6 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [Debugging Tools](https://github.com/linuxmuster/sophomorix4/wiki/Debugging_Tools)
 
+[Custom Scripts](https://github.com/linuxmuster/sophomorix4/wiki/Custom_Scripts)
+
 [Migration from linuxmuster.net 6.x](https://github.com/linuxmuster/sophomorix4/wiki/Migration)
