@@ -7,7 +7,7 @@
 * Organization Name: linuxmuster.net e.V.
 * Contact E-mail and Contact Name see at 47512: 
   * http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers
-* update the contact at: http://pen.iana.org/pen/PenModification.page
+* Update the contact at: http://pen.iana.org/pen/PenModification.page
 * For questions: iana-pen@iana.org
 * This includes the following OID's:
   * 1.3.6.1.4.1.47512.1... (sophomorix)
@@ -49,3 +49,6 @@
 # Open questions
 
 * Replication of schema to another server?
+* How to save a schema Version number? (Do Server attributes exist?)
+* Enable caching for some/which attributes? (Can that be enabled later?)
+* Can an attribute be hidden be updating the searchflag? with a sophomorix command? (like ldbedit?)
