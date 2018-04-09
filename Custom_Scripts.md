@@ -20,3 +20,5 @@ Modifying Attributes in the AD:
 * ...
 
 see the help (`<scriptname> --help`) or manpage (`man <scriptname>`) of the scripts.
+
+For your own purposes, use the attributes `sophomorixCustom*`. These custom attributes are there for you.
