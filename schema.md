@@ -52,3 +52,4 @@
 * How to save a schema Version number? (Do Server attributes exist?)
 * Enable caching for some/which attributes? (Can that be enabled later?)
 * Can an attribute be hidden be updating the searchflag? with a sophomorix command? (like ldbedit?)
+* rangeUpper and rangeLower for attributes?
