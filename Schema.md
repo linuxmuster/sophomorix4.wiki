@@ -21,6 +21,8 @@
   * All sophomorix attributes `sophomorix-samba --show-sophomorix-attributes`
   * One attribute in detail: `sophomorix-samba --show-attribute <attribute>`
 ## Special attributes
+The schema has some unused attributes, that can be used for upcoming stuff.
+
 ### For use by an experienced administrator for her own purpose:
   * sophomorixCustom1  (SingleValue)                                        
   * sophomorixCustom2  (SingleValue)                                         
