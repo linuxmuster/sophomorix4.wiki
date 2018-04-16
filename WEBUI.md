@@ -37,3 +37,9 @@ sophomorix is prepared to update certain attributes for the default interface WE
 `sophomorix-user` then knows valid UI-names and module names (Exits with error, if unvalid names pop up):
   * sophomorix.ini configures which UI-names are allowed (in `sophomorix.ini`)
   * `<UI-Name>=/abs/path/to/<UI-Name>.ini` configures the allowed module names
+
+## More Ideas
+
+ * `<UI-Name>.ini`: 
+  * Add WARN_<role>=TRUE/FALSE
+  * this is a great place for the `<UI-Name>` to add its config settings
