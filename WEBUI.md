@@ -32,7 +32,7 @@ sophomorix is prepared to update certain attributes for the default interface WE
 
 1.  In [sophomorix.ini](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/sophomorix.ini) , section [UI] add an absolute path to the config file (i.e. `ANOTHER_UI=/abs/path/to/<ANOTHER_UI>.ini`). This is a file which is part of the `ANOTHER_UI`-debian-package.
 
-2. To allow modifications [school.conf.master](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/master/school.conf.master) must contain an empty `ANOTHER_UI=`-Line, to allow modifications in the `<schoolname>.school.conf`-files.
+2. To allow modifications, [school.conf.master](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/master/school.conf.master) must contain an empty `ANOTHER_UI=`-Line, to allow modifications in the `<schoolname>.school.conf`-files.
 
 `sophomorix-user` then knows valid UI-names and module names (Exits with error, if unvalid names pop up):
   * sophomorix.ini configures which UI-names are allowed (in `sophomorix.ini`)
