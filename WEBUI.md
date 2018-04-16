@@ -41,5 +41,5 @@ sophomorix is prepared to update certain attributes for the default interface WE
 ## More Ideas
 
  * `<UI-Name>.ini`: 
-  * Add WARN_<role>=TRUE/FALSE
-  * this is a great place for the `<UI-Name>` to add its config settings
+   * Add WARN_<role>=TRUE/FALSE
+   * this is a great place for the `<UI-Name>` to add its config settings
