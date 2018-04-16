@@ -20,7 +20,7 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [Hooks](https://github.com/linuxmuster/sophomorix4/wiki/Hooks)
 
-[WEBUI and other Interaces](https://github.com/linuxmuster/sophomorix4/wiki/WEBUI)
+[WEBUI and other Interfaces](https://github.com/linuxmuster/sophomorix4/wiki/WEBUI)
 
 [External Mailservers](https://github.com/linuxmuster/sophomorix4/wiki/External_mail)
 
