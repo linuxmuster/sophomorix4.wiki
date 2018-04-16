@@ -23,3 +23,7 @@ sophomorix is prepared to update certain attributes for the default interface WE
     * Section`[<modulename>]` describes <modulename>
       * For each role it is defined if the module is visible or not
       * For each module it is defined which line must be in `sophomorixWebuiPermissionsCalculated` so that the module is displayed.
+
+2. The Maintainer values can be overridden by school administrators for each `sophomorixRole` by settings in `<schoolname>.school.conf` as shown here: [school.conf](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-developer/testtemplates/school.conf.template.ini.test)
+
+3. Finally there is the attribute `sophomorixWebuiPermissions` where the administrator can set values individually for each user
