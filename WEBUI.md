@@ -19,4 +19,7 @@ sophomorix is prepared to update certain attributes for the default interface WE
 
 `sophomorixWebuiPermissionsCalculated` is calculated for each user as follows:
 
-  *
+  1. The package maintainer of the WEBUI provides a config file with the following syntax: [WEBUI.ini](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-template/WEBUI.template.ini) in *.ini syntax
+    * Section`[<modulename>]` describes <modulename>
+      * For each role it is defined if the module is visible or not
+      * For each module it is defined which line must be in `sophomorixWebuiPermissionsCalculated` so that the module is displayed.
