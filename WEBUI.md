@@ -27,3 +27,7 @@ sophomorix is prepared to update certain attributes for the default interface WE
 2. The Maintainer values can be overridden by school administrators for each `sophomorixRole` by settings in `<schoolname>.school.conf` as shown here: [school.conf](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-developer/testtemplates/school.conf.template.ini.test)
 
 3. Finally there is the attribute `sophomorixWebuiPermissions` where the administrator can set values individually for each user
+
+## Adding a new Interface (i.e.`ANOTHER_UI`) by the sophomorix developers
+
+1.  In [sophomorix.ini](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/sophomorix.ini) , section [UI] add an absolute path to the config file (i.e. `ANOTHER_UI=/abs/path/to/<module>.ini`). This is a file which is part of the `ANOTHER_UI`-debian-package.
