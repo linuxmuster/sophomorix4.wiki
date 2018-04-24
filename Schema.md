@@ -57,3 +57,4 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   * update searchflag attribute and restart samba recreates the index?
 * Can an attribute be hidden be updating the searchflag? with a sophomorix command? (like ldbedit?)
 * rangeUpper and rangeLower for attributes?
+* smbclient: switching bach to protocol `-mNT1` : How long will that work?
