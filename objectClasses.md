@@ -7,36 +7,18 @@ This diagram shows which files/commands create AD Objects, and what sophomorixRo
 # Devices and their sophomorixRole
 
 At the moment, the `sophomorixRole` for devices is used only for display purposes (show all printers, ...). 
-Later it might be used for other purposes (remote screen access only to computers with the role `classroom-studentcomputer`, ...)
+Later it might be used for other purposes (dding  group for a printer, ...)
 
-Every line in `<school.>devices.csv` leads to a device that is reflected by the following in AD:
+Every line in `<school.>devices.csv` has a sophomorixRole in Field 9 which ist added to the computeraccount in AD:
 * For every device: A dnsNode (and a dnsZone)
-* If the `account_flag` (Field 10 in `<school.>devices.csv`) is set to `1`:
-  * A computer Account (objectclass=computer) with the `sophomorixRole` `otherdevice`
-  * If `sophomorixRole` (Field 15 in `<school.>devices.csv`) is set to a valid `sophomorixRole`, then this role ist used.
+* If a sophomorixRole Field 9 leads to a computer account:
+  * A computer Account (objectclass=computer) with the `sophomorixRole` `<FIELD9>`
 
-## sophomorixRole
-* If the device is created by `sophomorix` with a computer account (objectclass=computer), then it has an AD attribute `sophomorixRole`.
+To find out which sophomorixRole exist and which leads to a computer account see:
 
-Existing Roles:
+ https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/sophomorix.ini
 
-| sophomorixRole            | Description                                      |
-|---------------------------|--------------------------------------------------|
-| otherdevice               | This is the default                              |
-| staffcomputer             |  Computers in janitor rooms etc.                 |
-| server                    | Its a server                                     |
-| printer                   | Its a printer                                    |
-| classroom-teachercomputer | Computer in a classroom for teachers             |
-| classroom-studentcomputer | Computer in a classroom for students             |
-| faculty-teachercomputer   | Computer in a faculty room (teacher access only) |
-
-
-
-
-Proposed Roles:
-
-| Rolle                | Beschreibung                          |   
-|----------------------|---------------------------------------|                                                                       
+in the sections: [computerrole.*]
 
 
 # Groups and their sophomorixType
