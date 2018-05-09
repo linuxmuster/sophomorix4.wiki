@@ -83,7 +83,7 @@ Overview of Group-Types created by sophomorix:
 | teacherclass       | Role: teacher                       | group of teachers              | `<s->teachers`                       |
 | project            | ---                                 | teacher-picked members         | `p_<any-name>`                       |
 | sophomorix-group   | ---                                 | admin-picked members           | `<any name>`                         | 
-| room               | Role: computer                      | ??                             | ??
+| room               | All device roles                    | group of devices               | `<any name>` 
 | admins             | Role:schooladministrator            | power over one school          | `<s->admins`                         | 
 | school             | Role: all user roles                | one group for each school      | <s>                                |
 | powergroup         | teacher,student,globaladministrator | power over all schools         | global-admins,global-teachers, ... |
