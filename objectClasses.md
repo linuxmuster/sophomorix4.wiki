@@ -100,12 +100,13 @@ Overview of Group-Types created by sophomorix:
 
 | sophomorixType     | created for sophomorixRole/Type     | Description                    | Example                            |
 |--------------------|-------------------------------------|--------------------------------|------------------------------------|
-| adminclass         | Role: student                       | class of students              | `<s-><any-class-name>`               |
-| teacherclass       | Role: teacher                       | group of teachers              | `<s->teachers`                       |
-| project            | ---                                 | teacher-picked members         | `p_<any-name>`                       |
-| sophomorix-group   | ---                                 | admin-picked members           | `<any name>`                         | 
-| room               | All device roles                    | group of devices               | `<any name>` 
-| admins             | Role:schooladministrator            | power over one school          | `<s->admins`                         | 
+| adminclass         | Role: student                       | class of students              | `<s-><any-class-name>`             |
+| teacherclass       | Role: teacher                       | group of teachers              | `<s->teachers`                     |
+| project            | ---                                 | teacher-picked members         | `p_<any-name>`                     |
+| sophomorix-group   | ---                                 | admin-picked members           | `<any name>`                       | 
+| room               | All device roles                    | group of devices               | `<any name>`                       |
+| printer            | Role: printer                       | group of a printer             | dnsNode name of device             |
+| admins             | Role:schooladministrator            | power over one school          | `<s->admins`                       | 
 | school             | Role: all user roles                | one group for each school      | <s>                                |
 | powergroup         | teacher,student,globaladministrator | power over all schools         | global-admins,global-teachers, ... |
 | alladmins          | Type: admins                        | hirachical members             | all-admins                         |
@@ -114,7 +115,7 @@ Overview of Group-Types created by sophomorix:
 | allwebfilter       | Type: webfilter                     | hirachical members             | all-webfilter                      |
 | allintranetaccess  | Type: intranetaccess                | hirachical members             | all-intranetaccess                 |
 | allprinting        | Type: printing                      | hirachical members             | all-printing                       |
-| ouclass            | Type: adminclass                    | students of a school           | `<s->students`                       |
+| ouclass            | Type: adminclass                    | students of a school           | `<s->students`                     |
 | allclass           |                                     |                                | all-students, all-teachers         |
 | allschool          |                                     | all users of all schools       | "SCHOOLS"                          |
 
