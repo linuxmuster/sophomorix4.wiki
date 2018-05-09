@@ -7,7 +7,7 @@ This diagram shows which files/commands create AD Objects, and what sophomorixRo
 # Devices and their sophomorixRole
 
 At the moment, the `sophomorixRole` for devices is used only for display purposes (show all printers, ...). 
-Later it might be used for other purposes (dding  group for a printer, ...)
+Later it might be used for other purposes (adding  group for a printer, ...)
 
 Every line in `<school.>devices.csv` has a sophomorixRole in Field 9 which ist added to the computeraccount in AD:
 * For every device: A dnsNode (and a dnsZone)
