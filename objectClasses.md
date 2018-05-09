@@ -20,6 +20,27 @@ To find out which sophomorixRole exist and which leads to a computer account see
 
 in the sections: [computerrole.*]
 
+The allowed roles are:
+
+   * addc (computer account)
+   * byod
+   * classroom-teachercomputer (computer account)
+   * computer (computer account)
+   * faculty-teachercomputer (computer account)
+   * iponly
+   * mobile (computer account)
+   * printer (computer account)
+   * router
+   * server (computer account)
+   * staff (computer account)
+   * switch
+   * thinclient
+   * voip
+   * wlan
+
+
+
+
 
 # Groups and their sophomorixType
 
