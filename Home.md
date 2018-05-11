@@ -22,6 +22,8 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [WEBUI and other Interfaces](https://github.com/linuxmuster/sophomorix4/wiki/WEBUI)
 
+[Printing with LaTeX](https://github.com/linuxmuster/sophomorix4/wiki/Printing)
+
 [External Mailservers](https://github.com/linuxmuster/sophomorix4/wiki/External_mail)
 
 [Time](https://github.com/linuxmuster/sophomorix4/wiki/Time)
