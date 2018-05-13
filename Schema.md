@@ -51,6 +51,8 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 # Open questions
 
 * Replication of schema to another server?
+* schemaIDGUID and schemaIDGUID : Must they be just different? (or calculated?)
+* schemaIDGUID :: (Double colon, or syntax error)
 * How to save a schema Version number? (Do Server attributes exist?)
 * Enable caching for some/which attributes? 
   * Can that be enabled later?
