@@ -58,3 +58,5 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 * Can an attribute be hidden be updating the searchflag? with a sophomorix command? (like ldbedit?)
 * rangeUpper and rangeLower for attributes?
 * smbclient: switching bach to protocol `-mNT1` : How long will that work?
+* Is there a command (without using an editor) for:
+`ldbedit --editor emacs -H /var/lib/samba/private/sam.ldb CN=sophomorix-Comment searchflags --option="dsdb:schema update allowed=yes" -b CN=schema,CN=configuration,DC=linuxmuster,DC=local`
