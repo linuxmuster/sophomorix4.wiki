@@ -78,7 +78,9 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   * Can this mechanism be used to manage the searchFlags on debian package update
   * What if parts of the ldif fail ? --> no changes made
   * how can we add a Version number to the schema (attribute attatched to the domaincontroller?)
- 
+
+     `CN=Server,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local`
+
 
 * rangeUpper and rangeLower for attributes?
 * smbclient: switching back to protocol `-mNT1` : How long will that work?
