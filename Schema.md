@@ -54,6 +54,8 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 * schemaIDGUID and schemaIDGUID : Must they be just different? (or calculated?)
 * schemaIDGUID :: (Double colon, or syntax error)
 * How to save a schema Version number? (Do Server attributes exist?)
+  `CN=Server,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local`
+
 * Enable caching for some/which attributes? 
   * Can that be enabled later?
   * update searchflag attribute and restart samba recreates the index?
@@ -77,10 +79,6 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 
   * Can this mechanism be used to manage the searchFlags on debian package update
   * What if parts of the ldif fail ? --> no changes made
-  * how can we add a Version number to the schema (attribute attatched to the domaincontroller?)
-
-     `CN=Server,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local`
-
-
+  
 * rangeUpper and rangeLower for attributes?
 * smbclient: switching back to protocol `-mNT1` : How long will that work?
