@@ -59,7 +59,7 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 
 * Enable caching for some/which attributes? 
   * Can that be enabled later?
-  * update searchflag attribute and restart samba recreates the index?
+  * update searchflag attribute and restart samba recreates/deletes the index?
 * The searchFlags can be updated by an ldif file: `ldbmodify -H /var/lib/samba/private/sam.ldb  ./file.ldif --option="dsdb:schema update allowed"=true`
 
   * with the *.ldif-file:
@@ -83,3 +83,5 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   
 * rangeUpper and rangeLower for attributes?
 * smbclient: switching back to protocol `-mNT1` : How long will that work?
+* Is there a way to find out which user is logged in on which computer(dnsname)/computer$/IP/MAC(one of them would be sufficient)?
+  parsing `smbstatus -b` is a bit awkward
