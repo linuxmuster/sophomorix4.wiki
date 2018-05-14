@@ -57,8 +57,28 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 * Enable caching for some/which attributes? 
   * Can that be enabled later?
   * update searchflag attribute and restart samba recreates the index?
-* Can an attribute be hidden be updating the searchflag? with a sophomorix command? (like ldbedit?)
+* The searchFlags can be updated by an ldif file: `ldbmodify -H /var/lib/samba/private/sam.ldb  ./file.ldif --option="dsdb:schema update allowed"=true`
 
-`ldbedit --editor emacs -H /var/lib/samba/private/sam.ldb CN=sophomorix-Comment searchflags --option="dsdb:schema update allowed=yes" -b CN=schema,CN=configuration,DC=linuxmuster,DC=local`
+  * with the *.ldif-file:
+
+    ```LDIF
+    dn: CN=Sophomorix-Comment,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local
+    objectClass: attributeSchema
+    changetype: modify
+    replace:searchFlags
+    searchFlags: 128
+    
+    dn: CN=sophomorix-Add-Mail-Quota,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local
+    objectClass: attributeSchema
+    changetype: modify
+    replace:searchFlags
+    searchFlags: 128
+    ```
+
+  * Can this mechanism be used to manage the searchFlags on debian package update
+  * What if parts of the ldif fail ? --> no changes made
+  * how can we add a Version number to the schema (attribute attatched to the domaincontroller?)
+ 
+
 * rangeUpper and rangeLower for attributes?
 * smbclient: switching back to protocol `-mNT1` : How long will that work?
