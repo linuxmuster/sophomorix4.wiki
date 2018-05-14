@@ -50,6 +50,7 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 
 # Open questions
 
+* Samba 4.7.6 (ubuntu Bionic)
 * Replication of schema to another server?
 * schemaIDGUID and schemaIDGUID : Must they be just different? (or calculated?)
 * schemaIDGUID :: (Double colon, or syntax error)
