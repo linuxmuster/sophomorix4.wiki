@@ -80,6 +80,7 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 
   * Can this mechanism be used to manage the searchFlags on debian package update
   * What if parts of the ldif fail ? --> no changes made
+  * ist there a way (changetype add,modify) to add if nonexisting/modify if existing?
   
 * rangeUpper and rangeLower for attributes?
 * smbclient: switching back to protocol `-mNT1` : How long will that work?
