@@ -52,11 +52,16 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 
 * Samba 4.7.6 (ubuntu Bionic)
 * Replication of schema to another server?
+  * This works on 4.7.6
 * schemaIDGUID and schemaIDGUID : Must they be just different? (or calculated?)
-* schemaIDGUID :: (Double colon, or syntax error)
+  * We should use a tool to create these ID's: --> which tool?
+  * on schema updates these numbers might be not updated/also updated?
+* schemaIDGUID :: (Double colon)
+  * The double colon means: Following Value is utfbase64 encoded
 * How to save a schema Version number? (Do Server attributes exist?)
   `CN=Server,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local`
-
+  * The MSN exchange schema does this: ms-exch-schema-version
+  * more to come ...
 * Enable caching for some/which attributes? 
   * Can that be enabled later?
   * update searchflag attribute and restart samba recreates/deletes the index?
