@@ -62,9 +62,10 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   `CN=Server,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local`
   * The MSN exchange schema does this: ms-exch-schema-version
   * more to come ...
-* Enable caching for some/which attributes? 
-  * Can that be enabled later?
-  * update searchflag attribute and restart samba recreates/deletes the index?
+* Enable indexin for some/which attributes? 
+  * Can that be enabled later by searchFlags update
+  * After samba restart the indexes are updated to current values
+  * samba can be restarted later
 * The searchFlags can be updated by an ldif file: `ldbmodify -H /var/lib/samba/private/sam.ldb  ./file.ldif --option="dsdb:schema update allowed"=true`
 
   * with the *.ldif-file:
@@ -88,6 +89,11 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   * ist there a way (changetype add,modify) to add if nonexisting/modify if existing?
   
 * rangeUpper and rangeLower for attributes?
+  * Without there attributes, the length is flexible
+  * webui will test with a huge length in attribute sophomorixWebuiDashboard if its enough.
 * smbclient: switching back to protocol `-mNT1` : How long will that work?
+  * protocol version 1 will be supported for a long time on the server ( roughly ... 10 years)
+  * I will show servet the commands that need the `-mNT1`-switch
 * Is there a way to find out which user is logged in on which computer(dnsname)/computer$/IP/MAC(one of them would be sufficient)?
-  parsing `smbstatus -b` is a bit awkward
+  * parsing `smbstatus -b` is a bit awkward
+  * Where are the samba event logs? Parsing these might show this users
