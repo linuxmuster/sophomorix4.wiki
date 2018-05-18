@@ -63,7 +63,7 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   * The MSN exchange schema does this: ms-exch-schema-version
   * more to come ...
 * Enable indexin for some/which attributes? 
-  * Can that be enabled later by searchFlags update
+  * Can be enabled later by searchFlags update
   * After samba restart the indexes are updated to current values
   * samba can be restarted later
 * The searchFlags can be updated by an ldif file: `ldbmodify -H /var/lib/samba/private/sam.ldb  ./file.ldif --option="dsdb:schema update allowed"=true`
