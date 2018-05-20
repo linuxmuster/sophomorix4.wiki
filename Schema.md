@@ -83,7 +83,7 @@ To allow a modification of the sophomorix schema, there can follow updates.
 
 Updates are files:
   * in LDIF syntax
-  * named: `sophomorix-schema_update-<num>.ldif`
+  * named: `sophomorix-schema-update-<num>.ldif`
   * in the directory ....
   * increasing the `CN=Sophomorix-Schema-Version` to `rangeUpper: <num>`.
   * containing modifications to the schema
