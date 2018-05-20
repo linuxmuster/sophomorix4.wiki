@@ -46,6 +46,55 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   * sophomorixIntrinsicMulti4  (MultiValue)                                      
   * sophomorixIntrinsicMulti5  (MultiValue)      
      
+# Schema installation and update
+
+## Schema installation
+
+Installing the sophomorix schema is NOT done by package install (since it needs a preconfigured samba???).
+
+You either install the schema 
+
+1. manually by:
+
+ * A manual will follow to set up sophomorix without linuxmuster-base7
+
+Or
+
+2.  you leave the schema installation to the linuxmuster-base7 setup routine. This will also configure your samba  nicely. This is the recommended way.
+
+The installed schema (Version 1) consists of the following 3 files 1_*, 2_*,3_*:
+
+???Add Link to final schmena
+
+These 3 files will never be changed again after the beta release of LMN7.
+
+The schema Version is found in the attribute `CN=Sophomorix-Schema-Version` as `rangeUpper: 1` 
+(1 is an integer and describes the schema Version)
+
+To show the current schema Version in AD, you can issue the command:
+
+`sophomorix-samba --show-sophomorix-attributes`
+
+
+
+## Schema updates
+
+To allow a modification of the sophomorix schema, there can follow updates.
+
+Updates are files:
+  * in LDIF syntax
+  * named: sophomorix-schema_update-<num>.ldif
+  * in the directory ....
+  * increasing the `CN=Sophomorix-Schema-Version` to `rangeUpper: <num>`.
+  * containing modifications to the schema
+
+The ldif files are loaded completely, or NOT AT ALL. So if the update files increases `rangeUpper: <num>` to `<num>` the update was succesful.
+
+The sophomorix schema Version that sophomorix expects and updates to, is configured in `sophomorix-devel.conf`:
+
+???Link added, when final
+
+Before doing any changes to the AD, sophomorix checks the Version in AD (`rangeUpper: <num>` of `CN=Sophomorix-Schema-Version`). If it does not match with the expected Version in `sophomorix-devel.conf`, the AD connect will fail, and sophomorix will not change anything on your system.
 
 
 # Open questions
