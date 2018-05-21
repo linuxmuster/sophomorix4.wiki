@@ -50,9 +50,9 @@ The schema has some unused attributes, that can be used for upcoming stuff.
 
 ## Schema installation
 
-Installing the sophomorix schema is NOT done by package install (since it needs a preconfigured samba???).
+Installing the sophomorix schema is NOT done by package install (since it needs a provisioned samba).
 
-You either install the schema 
+You either install the schema
 
 1. manually by:
 
@@ -71,21 +71,20 @@ These 3 files will never be changed again after the beta release of LMN7.
 The schema Version is found in the attribute `CN=Sophomorix-Schema-Version` as `rangeUpper: 1` 
 (1 is an integer and describes the schema Version)
 
-To show the current schema Version in AD, you can issue the command:
+To show the current schema Version (and sophomorix attributes) in AD, you can issue the command:
 
 `sophomorix-samba --show-sophomorix-attributes`
 
 
-
 ## Schema updates
 
-To allow a modification of the sophomorix schema, there can follow updates.
+To allow a modification of the sophomorix schema, there will follow updates.
 
 Updates are files:
   * in LDIF syntax
   * named: `sophomorix-schema-update-<num>.ldif`
   * in the directory ....
-  * increasing the `CN=Sophomorix-Schema-Version` to `rangeUpper: <num>`.
+  * increasing the `CN=Sophomorix-Schema-Version` to `rangeUpper: <num>` (This will increase the Version number)
   * containing modifications to the schema
 
 The ldif files are loaded completely, or NOT AT ALL. So if the update files increases `rangeUpper: <num>` to `<num>` the update was succesful.
@@ -94,7 +93,8 @@ The sophomorix schema Version that sophomorix expects and updates to, is configu
 
 ???Link added, when final
 
-Before doing any changes to the AD, sophomorix checks the Version in AD (`rangeUpper: <num>` of `CN=Sophomorix-Schema-Version`). If it does not match with the expected Version in `sophomorix-devel.conf`, the AD connect will fail, and sophomorix will not change anything on your system.
+Right after binding to AD and before doing any changes to the AD, sophomorix checks the Version in AD (`rangeUpper: <num>` of `CN=Sophomorix-Schema-Version`). If it does not match with the expected Version in `sophomorix-devel.conf`, the AD connect will result i a exit, and sophomorix will not change anything on your system.
+(Some commands like sophomorix-query will work, since they are only reaing the AD)
 
 
 # Open questions
@@ -107,11 +107,7 @@ Before doing any changes to the AD, sophomorix checks the Version in AD (`rangeU
   * on schema updates these numbers might be not updated/also updated?
 * schemaIDGUID :: (Double colon)
   * The double colon means: Following Value is utfbase64 encoded
-* How to save a schema Version number? (Do Server attributes exist?)
-  `CN=Server,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local`
-  * The MSN exchange schema does this: ms-exch-schema-version
-  * more to come ...
-* Enable indexin for some/which attributes? 
+* Enable indexing for some/which attributes? 
   * Can be enabled later by searchFlags update
   * After samba restart the indexes are updated to current values
   * samba can be restarted later
