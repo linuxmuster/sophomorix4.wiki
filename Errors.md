@@ -29,4 +29,5 @@ Error handling includes WARNING handling
 
     `&result_sophomorix_add_summary({...});`
 8. The script exits, logging into `command.log` and showing the messages on console (or as json with `-j` or `-jj`)
+
     `&log_script_end(\@arguments,\%sophomorix_result,$json);`
