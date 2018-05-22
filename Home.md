@@ -20,6 +20,8 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 [Hooks](https://github.com/linuxmuster/sophomorix4/wiki/Hooks)
 
+[ERROR handling](https://github.com/linuxmuster/sophomorix4/wiki/Errors)
+
 [WEBUI and other Interfaces](https://github.com/linuxmuster/sophomorix4/wiki/WEBUI)
 
 [Printing with LaTeX](https://github.com/linuxmuster/sophomorix4/wiki/Printing)
