@@ -16,30 +16,7 @@ Every line in `<school.>devices.csv` has a sophomorixRole in Field 9 which ist a
 
 To find out which sophomorixRole exist and which leads to a computer account see:
 
- https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/sophomorix.ini
-
-in the sections: [computerrole.*]
-
-The allowed roles are:
-
-   * addc (computer account)
-   * byod
-   * classroom-teachercomputer (computer account)
-   * computer (computer account)
-   * faculty-teachercomputer (computer account)
-   * iponly
-   * mobile (computer account)
-   * printer (computer account)
-   * router
-   * server (computer account)
-   * staff (computer account)
-   * switch
-   * thinclient
-   * voip
-   * wlan
-
-
-
+`sophomorix-samba --show-roletype`
 
 
 # Groups and their sophomorixType
