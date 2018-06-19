@@ -172,13 +172,29 @@ The hashed passwords are imported with:
 
 ### 7.  Copy configuration files into new server
 
-  This will modify the files.
+  This will modify some files.
 
   You must run the script TWICE! (Guess its a bug)
 
-    `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --restore-config-files`
+  `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --restore-config-files`
 
+  You should then edit `school.conf` to to your liking (This is not automatically updated!)
 
+### 8.  Do a sophomorix run to update utf8, webui-permissions and maybe more
+
+  `sophomorix-check`
+
+  Verify that there are no users to be added:
+
+  `sophomorix-add -i`
+
+  Update user names to utf8, set sophomorixWebuiPermissionsCalculated, ... maybe more 
+
+  `sophomorix-update`
+
+  Delete overdue users (accotding to your settings in school.conf)
+
+  `sophomorix-kill`
 
 # Open Questions
 
