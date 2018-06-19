@@ -64,28 +64,41 @@ There are 2 scripts that help you with the import:
 
     `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --analyze`
 
-    This will show you 
-    * ERROR: missing files (`/etc/sophomorix/user/mail/*` is not used on every installation)
-    * INFO: groups that are renamed during migration
-    * WARNING: about overwriting files, ...
+  This will show you
+
+  * ERROR: missing files (`/etc/sophomorix/user/mail/*` is not used on every installation)
+  * INFO: groups that are renamed during migration
+  * WARNING: about overwriting files, ...
 
 ### 2.  Create class script and run it:
 
-    `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --create-class-script`
+  `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --create-class-script`
 
-    `# /root/sophomorix-vampire/sophomorix-vampire-classes.sh`
+  `# /root/sophomorix-vampire/sophomorix-vampire-classes.sh`
 
-     This will create a script that creates the classes before the users (with the renamings of step 1)
+  This will create a script that creates the classes before the users (with the renamings of step 1)
+
+  **Tests:**
+
+  `# sophomorix-class -i`
+
+  `# sophomorix-class -i --class teachers`
 
 ### 3.  Create file sophomorix.add and add these users
 
-    `# sophomorix-vampire --datadir ../sophomorix4-migration-data --create-add-file`
+First disable password length and complexity restrictions to allow simple passwords:
 
-    # cp /root/sophomorix-vampire/sophomorix.add /var/lib/sophomorix/check-result/sophomorix.add
+  `samba-tool domain passwordsettings set --complexity=off`
 
-    `# sophomorix-add -i (Read ERRORS and WARNINGS, fix them manually)`
+  `samba-tool domain passwordsettings set --min-pwd-length=2`
 
-    `# sophomorix-add (Add the users)`
+  `# sophomorix-vampire --datadir ../sophomorix4-migration-data --create-add-file`
+
+  # cp /root/sophomorix-vampire/sophomorix.add /var/lib/sophomorix/check-result/sophomorix.add
+
+  `# sophomorix-add -i (Read ERRORS and WARNINGS, fix them manually)`
+
+  `# sophomorix-add (Add the users)`
 
 # Open Questions
 
