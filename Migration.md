@@ -40,5 +40,5 @@ On the old server V6 do:
 
   `rm -rf /root/sophomorix-dump.projects`
 
-## STEP 2: Import the data on the new linuxmuster.net 7.x server
+## STEP 2: Import the data on linuxmuster.net 7.x server
 
