@@ -1,6 +1,6 @@
 # Migration from linuxmuster.net 6.x
 
-## Save data from old linuxmuster.net 6.x server.
+## STEP 1: Save data from old linuxmuster.net 6.x server
 
 On the old server V6 do:
 
@@ -39,3 +39,6 @@ On the old server V6 do:
   `rm -rf /root/sophomorix-dump-viewdumps`
 
   `rm -rf /root/sophomorix-dump.projects`
+
+## STEP 2: Import the data on the new linuxmuster.net 7.x server
+
