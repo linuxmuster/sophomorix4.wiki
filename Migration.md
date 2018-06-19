@@ -42,3 +42,16 @@ On the old server V6 do:
 
 ## STEP 2: Import the data on linuxmuster.net 7.x server
 
+There are 2 scripts that help you with the import:
+
+1. The script that does the job step by step:
+
+   `sophomorix-vampire`
+
+   See `sophomorix-vampire -h` for the options and steps
+
+2. An example script, that does everything for a typical school:
+
+    `sophomorix-vampire-example`
+
+
