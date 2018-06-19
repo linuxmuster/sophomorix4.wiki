@@ -144,6 +144,19 @@ The hashed passwords are imported with:
 
   `# sophomorix-user -i --user <na*>`
 
+### 5.  Create script to add administrators to classes and run it
+
+  `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --create-class-adminadd-script`
+
+  `# /root/sophomorix-vampire/sophomorix-vampire-classes-adminadd.sh`
+
+### 6. Create project script and run it
+
+  This step will create all projects.
+
+  `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --create-project-script`
+
+  `# /root/sophomorix-vampire/sophomorix-vampire-projects.sh`
 
 # Open Questions
 
