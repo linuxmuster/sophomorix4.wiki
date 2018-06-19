@@ -3,7 +3,7 @@
 * All data is moved into the `default-school`
 
 
-## A: Save data from old linuxmuster.net 6.x server
+# A: Save data from old linuxmuster.net 6.x server
 
 On the old server V6 do:
 
@@ -43,7 +43,7 @@ On the old server V6 do:
 
   `rm -rf /root/sophomorix-dump.projects`
 
-## B: Import the data on linuxmuster.net 7.x server
+# B: Import the data on linuxmuster.net 7.x server
 
 There are 2 scripts that help you with the import:
 
@@ -58,9 +58,9 @@ There are 2 scripts that help you with the import:
     `sophomorix-vampire-example`
 
 
-### The following are the steps of the migration:
+## The following are the steps of the migration:
 
-1. Test if dump is complete, read INFO, ERRORS and WARNINGS:
+### 1. Test if dump is complete, read INFO, ERRORS and WARNINGS:
 
     `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --analyze`
 
@@ -69,13 +69,23 @@ There are 2 scripts that help you with the import:
     * INFO: groups that are renamed during migration
     * WARNING: about overwriting files, ...
 
-2.  Create class script and run it:
+### 2.  Create class script and run it:
 
     `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --create-class-script`
 
-    `# /root/sophomorix-vampire-classes.sh`
+    `# /root/sophomorix-vampire/sophomorix-vampire-classes.sh`
 
      This will create a script that creates the classes before the users (with the renamings of step 1)
+
+### 3.  Create file sophomorix.add and add these users
+
+    `# sophomorix-vampire --datadir ../sophomorix4-migration-data --create-add-file`
+
+    # cp /root/sophomorix-vampire/sophomorix.add /var/lib/sophomorix/check-result/sophomorix.add
+
+    `# sophomorix-add -i (Read ERRORS and WARNINGS, fix them manually)`
+
+    `# sophomorix-add (Add the users)`
 
 # Open Questions
 
