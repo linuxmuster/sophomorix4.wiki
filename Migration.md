@@ -86,19 +86,30 @@ There are 2 scripts that help you with the import:
 
 ### 3.  Create file sophomorix.add and add these users
 
-First disable password length and complexity restrictions to allow simple passwords:
+First disable password length and complexity restrictions of samba4 to allow simple passwords:
 
   `samba-tool domain passwordsettings set --complexity=off`
 
   `samba-tool domain passwordsettings set --min-pwd-length=2`
 
+Then create an `sophomorix.add` file from the dumped data:
+
   `# sophomorix-vampire --datadir ../sophomorix4-migration-data --create-add-file`
 
-  # cp /root/sophomorix-vampire/sophomorix.add /var/lib/sophomorix/check-result/sophomorix.add
+Copy it to the right place, and add the users (this will take time, about 1 second per user)
 
-  `# sophomorix-add -i (Read ERRORS and WARNINGS, fix them manually)`
+  `# cp /root/sophomorix-vampire/sophomorix.add /var/lib/sophomorix/check-result/sophomorix.add`
 
-  `# sophomorix-add (Add the users)`
+  `# sophomorix-add -i`
+
+(Read ERRORS and WARNINGS, fix them manually)
+
+Then add the users (this will take time, about 1 second per user)
+
+  `# sophomorix-add`
+
+* The users are added with their firstpasswords
+* The users are added without webui permissions (maybe this will be added later in this step)
 
 # Open Questions
 
