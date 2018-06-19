@@ -2,30 +2,40 @@
 
 ## Save data from old linuxmuster.net 6.x server.
 
-* Install from the babo repository:
+On the old server V6 do:
 
-   `# apt-get install sophomorix-dump`
+* Install `sophomorix-dump` from the babo repository:
+
+  `# apt-get install sophomorix-dump`
+  
+  If you don't want to include the babo repository do:
+
+  * Go to: `http://pkg.linuxmuster.net/babo/`
+  * Download the latest `sophomorix-dump_u.v.w-z_all.deb` 
+  * Install it with: `# dpkg -i sophomorix-dump_u.v.w-z_all.deb`
 
 *  Run the dump script:
 
-  `sophomorix-dump`
+  `# sophomorix-dump`
 
-This should run without errors. 
+  This should run without errors. 
 
-The following ERROR can be ignored:
+  The following ERROR can be ignored:
 
-`ERROR dumping: /root/sophomorix-dump/data/etc/sophomorix/user/mail/*`
+  `ERROR dumping: /root/sophomorix-dump/data/etc/sophomorix/user/mail/*`
 
-The dumped data ist in 
+  You find the dumped data in: 
 
-`/root/sophomorix-dump`
+  `/root/sophomorix-dump`
 
-Copy this directory (up to 15 MB) on the new LML7 Server.
+* Copy `/root/sophomorix-dump` (up to 15 MB) on the new LML7 Server.
 
-To remove the dumped date from the old server, delete:
+* Clean up the old server, if you wish
 
-`rm -rf /root/sophomorix-dump`
+  To remove the dumped date from the old server, delete:
 
-`rm -rf /root/sophomorix-dump-viewdumps`
+  `rm -rf /root/sophomorix-dump`
 
-`rm -rf /root/sophomorix-dump.projects`
+  `rm -rf /root/sophomorix-dump-viewdumps`
+
+  `rm -rf /root/sophomorix-dump.projects`
