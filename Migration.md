@@ -88,9 +88,9 @@ There are 2 scripts that help you with the import:
 
 First disable password length and complexity restrictions of samba4 to allow simple passwords:
 
-  `samba-tool domain passwordsettings set --complexity=off`
+  `# samba-tool domain passwordsettings set --complexity=off`
 
-  `samba-tool domain passwordsettings set --min-pwd-length=2`
+  `# samba-tool domain passwordsettings set --min-pwd-length=2`
 
 Then create an `sophomorix.add` file from the dumped data:
 
@@ -115,7 +115,7 @@ Then add the users (this will take time, about 1 second per user)
 
    Test if firstpasswords work: (At this stage 100% should work)
 
-  `sophomorix-passwd --test-firstpassword`
+  `# sophomorix-passwd --test-firstpassword`
 
 ### 4.  Import the hashed passwords into AD
 
@@ -136,12 +136,13 @@ The hashed passwords are imported with:
 
    Test if firstpasswords work: (At this stage only some should work, according your password policy)
 
-  `sophomorix-passwd --test-firstpassword`
+  `# sophomorix-passwd --test-firstpassword`
 
   Show one user or more:
 
-`sophomorix-user -i --user <name>`
+  `# sophomorix-user -i --user <name>`
 
+  `# sophomorix-user -i --user <na*>`
 
 
 # Open Questions
