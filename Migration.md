@@ -14,7 +14,7 @@ On the old server V6 do:
   * Download the latest `sophomorix-dump_u.v.w-z_all.deb` 
   * Install it with: `# dpkg -i sophomorix-dump_u.v.w-z_all.deb`
 
-*  Run the dump script:
+* Run the dump script:
 
   `# sophomorix-dump`
 
