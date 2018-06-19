@@ -1,5 +1,8 @@
 # Migration from linuxmuster.net 6.x
 
+* All data is moved into the `default-school`
+
+
 ## A: Save data from old linuxmuster.net 6.x server
 
 On the old server V6 do:
@@ -73,3 +76,8 @@ There are 2 scripts that help you with the import:
     `# /root/sophomorix-vampire-classes.sh`
 
      This will create a script that creates the classes before the users (with the renamings of step 1)
+
+# Open Questions
+
+* should we move quota also (sum up the + values and apply it to the school?)
+* Is there any need to import the dumped data in a certain school?
