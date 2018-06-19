@@ -111,6 +111,19 @@ Then add the users (this will take time, about 1 second per user)
 * The users are added with their firstpasswords
 * The users are added without webui permissions (maybe this will be added later in this step)
 
+### 4.  Import the hashed passwords into AD
+
+The hashed passwords are imported with:
+ 
+  `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --import-user-password-hashes`
+
+  Then Force complex passwords (which is the default):
+
+  `# samba-tool domain passwordsettings set --complexity=default`
+
+  `# samba-tool domain passwordsettings set --min-pwd-length=default`
+
+
 # Open Questions
 
 * should we move quota also (sum up the + values and apply it to the school?)
