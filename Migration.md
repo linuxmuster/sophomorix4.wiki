@@ -140,6 +140,8 @@ The hashed passwords are imported with:
 
   Show one user or more:
 
+  `# sophomorix-user -i`
+
   `# sophomorix-user -i --user <name>`
 
   `# sophomorix-user -i --user <na*>`
@@ -157,6 +159,26 @@ The hashed passwords are imported with:
   `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --create-project-script`
 
   `# /root/sophomorix-vampire/sophomorix-vampire-projects.sh`
+
+  **Tests**
+
+  Show one project or more:
+
+  `# sophomorix-project -i`
+
+  `# sophomorix-project -i -p <name>/<p_name>`
+
+  `# sophomorix-project -i -p <p_na*>`
+
+### 7.  Copy configuration files into new server
+
+  This will modify the files.
+
+  You must run the script TWICE! (Guess its a bug)
+
+    `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --restore-config-files`
+
+
 
 # Open Questions
 
