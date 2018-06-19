@@ -37,11 +37,11 @@ On the old server V6 do:
 
   To remove the dumped date from the old server, delete:
 
-  `rm -rf /root/sophomorix-dump`
+  `# rm -rf /root/sophomorix-dump`
 
-  `rm -rf /root/sophomorix-dump-viewdumps`
+  `# rm -rf /root/sophomorix-dump-viewdumps`
 
-  `rm -rf /root/sophomorix-dump.projects`
+  `# rm -rf /root/sophomorix-dump.projects`
 
 # B: Import the data on linuxmuster.net 7.x server
 
