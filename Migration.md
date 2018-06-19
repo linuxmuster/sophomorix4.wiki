@@ -78,7 +78,7 @@ There are 2 scripts that help you with the import:
 
   This will create a script that creates the classes before the users (with the renamings of step 1)
 
-  **Tests:**
+  **Tests**
 
   `# sophomorix-class -i`
 
@@ -111,17 +111,37 @@ Then add the users (this will take time, about 1 second per user)
 * The users are added with their firstpasswords
 * The users are added without webui permissions (maybe this will be added later in this step)
 
+  **Tests**
+
+   Test if firstpasswords work: (At this stage 100% should work)
+
+  `sophomorix-passwd --test-firstpassword`
+
 ### 4.  Import the hashed passwords into AD
 
 The hashed passwords are imported with:
  
   `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --import-user-password-hashes`
 
+   The result should be : `0 ERRORS:`
+  
+
   Then Force complex passwords (which is the default):
 
   `# samba-tool domain passwordsettings set --complexity=default`
 
   `# samba-tool domain passwordsettings set --min-pwd-length=default`
+
+  **Tests**
+
+   Test if firstpasswords work: (At this stage only some should work, according your password policy)
+
+  `sophomorix-passwd --test-firstpassword`
+
+  Show one user or more:
+
+`sophomorix-user -i --user <name>`
+
 
 
 # Open Questions
