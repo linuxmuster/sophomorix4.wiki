@@ -90,7 +90,7 @@ First disable password length and complexity restrictions of samba4 to allow sim
 
   `# samba-tool domain passwordsettings set --complexity=off`
 
-  `# samba-tool domain passwordsettings set --min-pwd-length=2`
+  `# samba-tool domain passwordsettings set --min-pwd-length=1`
 
 Then create an `sophomorix.add` file from the dumped data:
 
