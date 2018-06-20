@@ -223,6 +223,12 @@ The hashed passwords are imported with:
   * subnets.csv
   * share directories (read only) 
 
+### 11.  What else to do by hand
+
+  * add descriptions to projects
+  * change role of devices
+  * set quota
+
 # Open Questions
 
 * should we move quota also (sum up the + values and apply it to the school?)
