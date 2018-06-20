@@ -1,9 +1,9 @@
-# Migration from linuxmuster.net 6.x
+# Migration from linuxmuster.net 6.x to 7.x
 
 * All data is moved into the `default-school`
 
 
-# A: Save data from old linuxmuster.net 6.x server
+# A: Save data from old 6.x server
 
 On the old server V6 do:
 
@@ -43,7 +43,7 @@ On the old server V6 do:
 
   `# rm -rf /root/sophomorix-dump.projects`
 
-# B: Import the data on linuxmuster.net 7.x server
+# B: Import the data on 7.x server
 
 There are 2 scripts that help you with the import:
 
@@ -58,7 +58,7 @@ There are 2 scripts that help you with the import:
     `sophomorix-vampire-example`
 
 
-## The following are the steps of the migration:
+## Steps of migration:
 
 ### 1. Test if dump is complete, read INFO, ERRORS and WARNINGS:
 
@@ -215,6 +215,13 @@ The hashed passwords are imported with:
    Test if dns works:
 
   `# sophomorix-device --dns-test` 
+
+### 10.  Syncing data todo
+
+  * homes
+  * linbo
+  * subnets.csv
+  * share directories (read only) 
 
 # Open Questions
 
