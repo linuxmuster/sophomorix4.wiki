@@ -35,7 +35,7 @@ On the old server V6 do:
 
 * Clean up the old server, if you wish
 
-  To remove the dumped date from the old server, delete:
+  To remove the dumped data from the old server, delete:
 
   `# rm -rf /root/sophomorix-dump`
 
@@ -182,19 +182,39 @@ The hashed passwords are imported with:
 
 ### 8.  Do a sophomorix run to update utf8, webui-permissions and maybe more
 
-  `sophomorix-check`
+  `# sophomorix-check`
 
   Verify that there are no users to be added:
 
-  `sophomorix-add -i`
+  `# sophomorix-add -i`
 
   Update user names to utf8, set sophomorixWebuiPermissionsCalculated, ... maybe more 
 
-  `sophomorix-update`
+  `# sophomorix-update`
 
-  Delete overdue users (accotding to your settings in school.conf)
+  Delete overdue users (according to your settings in school.conf)
 
-  `sophomorix-kill`
+  `# sophomorix-kill`
+
+### 9.  Add the workstations
+
+   Bug: append `;;;;SETUP;` to the devices created by setup
+
+  `# sophomorix-device --nosync`    (later: --dry-run)
+
+  `# sophomorix-device`    (later: --sync)
+
+  **Tests**
+
+   Test if workstations:
+
+  `# sophomorix-device -d firewall -i`
+
+  `# sophomorix-device -r no-pxe -i`  (rooms Bug: zeigt auch hardwareclass)
+
+   Test if dns works:
+
+  `# sophomorix-device --dns-test` 
 
 # Open Questions
 
