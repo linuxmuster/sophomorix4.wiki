@@ -43,15 +43,9 @@ Then do the following on the old server V6:
 
 * Copy `/root/sophomorix-dump` (up to 15 MB) on the new LML7 Server.
 
-* Clean up the old server, if you wish
+* Clean up the old server (the dumped files you created before), if you wish:
 
-  To remove the dumped data from the old server, delete:
-
-  `# rm -rf /root/sophomorix-dump`
-
-  `# rm -rf /root/sophomorix-dump-viewdumps`
-
-  `# rm -rf /root/sophomorix-dump.projects`
+  `# sophomorix-dump --clean`
 
 # B: Import the data on 7.x server
 
