@@ -5,7 +5,17 @@
 
 # A: Save data from old 6.x server
 
-On the old server V6 do:
+The old server must be in a synchronised state. For this do the  following:
+
+* run the following:
+  1. `# sophomorix-check`
+  2. `# sophomorix-add`
+  3. `# sophomorix-move`
+  4. `# sophomorix-kill`
+
+* When you run `sophomorix-check` again, there should be no user to be added, moved or killed.
+
+Then do the following on the old server V6:
 
 * Install `sophomorix-dump` from the babo repository:
 
