@@ -200,6 +200,12 @@ The hashed passwords are imported with:
 
   `# sophomorix-kill`
 
+  **Tests**
+
+  Check if special chars are imported into AD (if you have special chars in students.csv and teachers.csv):
+
+  `# sophomorix-user -i -u <user_with_umlaut>`
+
 ### 9.  Add the workstations
 
    Bug: append `;;;;SETUP;` to the devices created by setup
@@ -210,7 +216,7 @@ The hashed passwords are imported with:
 
   **Tests**
 
-   Test if workstations:
+   Test if workstations are there:
 
   `# sophomorix-device -d firewall -i`
 
