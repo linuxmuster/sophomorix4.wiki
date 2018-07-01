@@ -226,7 +226,12 @@ The hashed passwords are imported with:
 
   `# sophomorix-device --dns-test` 
 
-### 10.  Syncing data todo
+### 10.  Run some tests with users and groups
+
+   `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --verify-uid
+`
+
+### 11.  Syncing data todo
 
   * homes
   * linbo
