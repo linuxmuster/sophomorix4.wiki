@@ -62,9 +62,11 @@ Or
 
 2.  you leave the schema installation to the linuxmuster-base7 setup routine. This will also configure your samba  nicely. This is the recommended way.
 
-The installed schema (Version 1) consists of the following 3 files 1_*, 2_*,3_*:
+The installed schema consists of the following 3 files:
 
-???Add Link to final schmena
+* [1_sophomorix-attributes.ldif](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/schema/1_sophomorix-attributes.ldif)
+* [2_sophomorix-classes.ldif](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/schema/2_sophomorix-classes.ldif)
+* [3_sophomorix-aux.ldif](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/schema/3_sophomorix-aux.ldif)
 
 These 3 files will never be changed again after the beta release of LMN7.
 
