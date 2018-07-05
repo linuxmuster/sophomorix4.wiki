@@ -101,48 +101,31 @@ Right after binding to AD and before doing any changes to the AD, sophomorix che
 
 # Open questions
 
-* Samba 4.7.6 (ubuntu Bionic)
 * Replication of schema to another server?
-  * This works on 4.7.6
-* schemaIDGUID and schemaIDGUID : Must they be just different? (or calculated?)
-  * We should use a tool to create these ID's: --> which tool?
+  * This works on samba 4.7.6
+* schemaIDGUID and schemaIDGUID : They must be generated.
+  * Use this tool to create these ID's: --> `uuidgen` (`apt-get install uuid-runtime`)
   * on schema updates these numbers might be not updated/also updated?
 * schemaIDGUID :: (Double colon)
-  * The double colon means: Following Value is utfbase64 encoded
+  * The double colon means: Following Value is utfbase64 encoded (not used anymore)
 * Enable indexing for some/which attributes? 
   * Can be enabled later by searchFlags update
   * After samba restart the indexes are updated to current values
-  * samba can be restarted later
+  * samba can be restarted later on schema update
 * The searchFlags can be updated by an ldif file: `ldbmodify -H /var/lib/samba/private/sam.ldb  ./file.ldif --option="dsdb:schema update allowed"=true`
 
-  * with the *.ldif-file:
-
-    ```LDIF
-    dn: CN=Sophomorix-Comment,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local
-    objectClass: attributeSchema
-    changetype: modify
-    replace:searchFlags
-    searchFlags: 128
-    
-    dn: CN=sophomorix-Add-Mail-Quota,CN=Schema,CN=Configuration,DC=linuxmuster,DC=local
-    objectClass: attributeSchema
-    changetype: modify
-    replace:searchFlags
-    searchFlags: 128
-    ```
+  * For an example ldif file see [sophomorix-schema-update-2.ldif](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/schema/schema-updates/sophomorix-schema-update-2.ldif))
 
   * Can this mechanism be used to manage the searchFlags on debian package update
     * Yes, but unneccesary searchFlags modifications will lead to unneccesary schema replication
-  * What if parts of the ldif fail ? --> no changes made (all or nothing)
+  * When parts of the ldif fail --> no changes made (all or nothing)
   * modify/replace combination above for searchFlags would create this attribute, if not there
 
-  
-* rangeUpper and rangeLower for attributes?
-  * Without there attributes, the length is flexible
+* rangeUpper and rangeLower for attributes:
+  * Without these attributes, the length is flexible
   * webui will test with a huge length in attribute sophomorixWebuiDashboard if its enough.
 * smbclient: switching back to protocol `-mNT1` : How long will that work?
   * protocol version 1 will be supported for a long time on the server ( roughly ... 10 years)
-  * I will show servet the commands that need the `-mNT1`-switch
 * Is there a way to find out which user is logged in on which computer(dnsname)/computer$/IP/MAC(one of them would be sufficient)?
   * parsing `smbstatus -b` is a bit awkward
   * Where are the samba event logs? Parsing these might show this users
