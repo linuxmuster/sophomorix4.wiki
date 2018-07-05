@@ -89,9 +89,9 @@ Updates are files:
 
 The ldif files are loaded completely, or NOT AT ALL. So if the update files increases `rangeUpper: <num>` to `<num>` the update was succesful.
 
-The sophomorix schema Version that sophomorix expects and updates to, is configured in `sophomorix-devel.conf`:
+The sophomorix schema Version that sophomorix expects and updates to, is configured in:
 
-???Link added, when final
+[sophomorix-devel.conf](https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/sophomorix-devel.conf) (`$sophomorix_schema_version=n`)
 
 Right after binding to AD and before doing any changes to the AD, sophomorix checks the Version in AD (`rangeUpper: <num>` of `CN=Sophomorix-Schema-Version`). If it does not match with the expected Version in `sophomorix-devel.conf`, the AD connect will result i a exit, and sophomorix will not change anything on your system.
 (Some commands like sophomorix-query will work, since they are only reaing the AD)
