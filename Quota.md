@@ -2,7 +2,12 @@
 
 * Filesystem quota are set on SMB shares by the samba command `smbcquotas` (smb client quotas).
 * All values are Hard limits. The soft limit of the SMB share is 80% of the hard limit.
-* The Value of the calculation is saved in the multivalue attribute `sophomorixQuota`. One Entry for each SMB-share
+* The Value of the calculation is saved in the multivalue attribute `sophomorixQuota` with one entry for each SMB-share:
+  `<sharename>:<value in MB>:<oldvalue in MB>:<status>:<comment>`
+
+  * The `<oldvalue in MB>` and `<status>` are used for internal sophomorix calculation (performance issues). 
+  * If `<status>` is a number, it shows to which value (in bytes) the quota was succesfully set (i.e. it should reflect the current Hardlimit on this share)
+
 * The verbose calculation for a `<user>` can be seen with the command:
 
     `sophomorix-quota -iv -u <user>`
@@ -31,7 +36,7 @@ This results in doubling (200%) every teachers Filesystem quota of default-schoo
 
 Each user has 2 Mailquota attributes:
 
-1. `sophomorixMailQuota` (Th individual override quota of a user and its comment, i.e. `200:smv membership`)
+1. `sophomorixMailQuota` (The individual override quota of a user and its comment, i.e. `200:smv membership`)
 2. `sophomorixMailQuotaCalculated` (The calculation result in MB to be used by Dovecot)
 
 
