@@ -5,7 +5,7 @@
 * The Value of the calculation is saved in the multivalue attribute `sophomorixQuota` with one entry for each SMB-share:
   `<sharename>:<value in MB>:<oldvalue in MB>:<status>:<comment>`
 
-  * The `<oldvalue in MB>` and `<status>` are used for internal sophomorix calculation (performance issues). 
+  * The `<oldvalue in MB>` and `<status>` are used for internal sophomorix calculation and display (performance issues). 
   * If `<status>` is a number, it shows to which value (in bytes) the quota was succesfully set (i.e. it should reflect the current Hardlimit on this share)
 
 * The verbose calculation for a `<user>` can be seen with the command:
