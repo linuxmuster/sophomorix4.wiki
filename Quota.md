@@ -1,6 +1,7 @@
 # Filesystem Quota
 
 * Filesystem quota are set on SMB shares by the samba command `smbcquotas` (smb client quotas).
+* All values are Hard limits. The soft limit of the SMB share is 80% of the hard limit.
 * The Value of the calculation is saved in the multivalue attribute `sophomorixQuota`. One Entry for each SMB-share
 * The verbose calculation for a `<user>` can be seen with the command:
 
