@@ -28,3 +28,8 @@ This results in doubling (200%) every teachers Filesystem quota of default-schoo
 
 
 # Mail Quota
+
+Each user has 2 Mailquota attributes:
+
+1. `sophomorixMailQuota` (Th individual override quota of a user and its comment, i.e. `200:smv membership`)
+2. `sophomorixMailQuotaCalculated` (The calculation result in MB to be used by Dovecot)
