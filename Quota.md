@@ -33,3 +33,9 @@ Each user has 2 Mailquota attributes:
 
 1. `sophomorixMailQuota` (Th individual override quota of a user and its comment, i.e. `200:smv membership`)
 2. `sophomorixMailQuotaCalculated` (The calculation result in MB to be used by Dovecot)
+
+
+The verbose calculation for a `<user>` can be seen with the command:
+
+  `sophomorix-quota -iv -u <user>`
+
