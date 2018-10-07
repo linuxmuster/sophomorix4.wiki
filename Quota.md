@@ -1,6 +1,13 @@
 # Filesystem Quota
 
-Filesystem quota can be set on SMB shares
+* Filesystem quota are set on SMB shares by the samba command `smbcquotas` (smb client quotas).
+* The Value of the calculation is saved in the multivalue attribute `sophomorixQuota`. One Entry for each SMB-share
+* The verbose calculation for a `<user>` can be seen with the command:
+
+    `sophomorix-quota -iv -u <user>`
+* The name of the SMB-share must exist in the network. It does NOT have to be a school share. It can be any other share with working quota, i.e. a NAS device.
+
+
 
 # Cloud Quota
 
