@@ -104,7 +104,7 @@ First disable password length and complexity restrictions of samba4 to allow sim
 
 Then create an `sophomorix.add` file from the dumped data:
 
-  `# sophomorix-vampire --datadir ../sophomorix4-migration-data --create-add-file`
+  `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --create-add-file`
 
 Copy it to the right place, and add the users (this will take time, about 1 second per user)
 
