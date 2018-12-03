@@ -49,6 +49,12 @@ Then do the following on the old server V6:
 
 # B: Import the data on 7.x server
 
+First install the sophomorix-vampire scripts:
+
+`# apt update`
+
+`# apt install sophomorix-vampire`
+
 There are 2 scripts that help you with the import:
 
 1. The script that does the job step by step:
