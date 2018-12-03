@@ -217,11 +217,10 @@ The hashed passwords are imported with:
 
 ### 9.  Add the workstations
 
-   Bug: append `;;;;SETUP;` to the devices created by setup
 
-  `# linuxmuster-import-devices --nosync`    (later: --dry-run)
+  `# linuxmuster-import-devices --dry-run`
 
-  `# linuxmuster-import-devices`    (later: --sync)
+  `# linuxmuster-import-devices`
 
   **Tests**
 
@@ -240,12 +239,43 @@ The hashed passwords are imported with:
    `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --verify-uid
 `
 
-### 11.  Syncing data todo
+### 11.  Syncing data with rsync
 
-  * homes
-  * linbo
-  * subnets.csv
-  * share directories (read only) 
+  Mount the old server home somewhere (for example to /mnt), so you can see:
+
+   `/mnt/home/share`
+
+   `/mnt/home/students`
+
+   `/mnt/home/teachers`
+
+and specify your mount directory as:  `--path-oldserver /mnt`
+
+Do some tests for a single student, teacher, class, project:
+
+   `# sophomorix-vampire --rsync-student-home <student>  --path-oldserver /mnt/home`
+
+   `# sophomorix-vampire --rsync-teacher-home <teacher>  --path-oldserver /mnt/home`
+
+   `# sophomorix-vampire --rsync-class-share <class>     --path-oldserver /mnt/home`
+
+   `# sophomorix-vampire --rsync-project-share <project> --path-oldserver /mnt/home`
+
+Sync all data of students, teachers, classe, projects:
+
+   `# sophomorix-vampire --rsync-all-student-homes  --path-oldserver /mnt` 
+
+   `# sophomorix-vampire --rsync-all-teacher-homes  --path-oldserver /mnt`
+
+   `# sophomorix-vampire --rsync-all-class-shares   --path-oldserver /mnt`
+
+   `# sophomorix-vampire --rsync-all-project-shares --path-oldserver /mnt`
+
+Sync the linbo dir:
+
+   `# sophomorix-vampire --rsync-linbo  --path-oldserver /mnt`
+
+  * subnets.csv ???
 
 ### 11.  What else to do by hand
 
