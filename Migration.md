@@ -49,7 +49,10 @@ Then do the following on the old server V6:
 
 # B: Import the data on 7.x server
 
-First install the sophomorix-vampire scripts:
+The Migration works only on an 7.x server that has NO additional users,groups,projects added. 
+Just the users of the linuxmuster setup are allowed.
+
+Install the sophomorix-vampire scripts:
 
 `# apt update`
 
@@ -216,9 +219,9 @@ The hashed passwords are imported with:
 
    Bug: append `;;;;SETUP;` to the devices created by setup
 
-  `# sophomorix-device --nosync`    (later: --dry-run)
+  `# linuxmuster-import-devices --nosync`    (later: --dry-run)
 
-  `# sophomorix-device`    (later: --sync)
+  `# linuxmuster-import-devices`    (later: --sync)
 
   **Tests**
 
