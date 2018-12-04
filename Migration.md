@@ -253,13 +253,13 @@ and specify your mount directory as:  `--path-oldserver /mnt`
 
 Do some tests for a single student, teacher, class, project:
 
-   `# sophomorix-vampire --rsync-student-home <student>  --path-oldserver /mnt/home`
+   `# sophomorix-vampire --rsync-student-home <student>  --path-oldserver /mnt`
 
-   `# sophomorix-vampire --rsync-teacher-home <teacher>  --path-oldserver /mnt/home`
+   `# sophomorix-vampire --rsync-teacher-home <teacher>  --path-oldserver /mnt`
 
-   `# sophomorix-vampire --rsync-class-share <class>     --path-oldserver /mnt/home`
+   `# sophomorix-vampire --rsync-class-share <class>     --path-oldserver /mnt`
 
-   `# sophomorix-vampire --rsync-project-share <project> --path-oldserver /mnt/home`
+   `# sophomorix-vampire --rsync-project-share <project> --path-oldserver /mnt`
 
 Sync all data of students, teachers, classe, projects:
 
