@@ -239,7 +239,7 @@ The hashed passwords are imported with:
    `# sophomorix-vampire --datadir /path/to/dir/sophomorix-dump --verify-uid
 `
 
-### 11.  Syncing data with rsync
+### 11.  Syncing user data with rsync
 
   Mount the old server home somewhere (for example to /mnt), so you can see:
 
@@ -271,14 +271,19 @@ Sync all data of students, teachers, classe, projects:
 
    `# sophomorix-vampire --rsync-all-project-shares --path-oldserver /mnt`
 
-Sync the linbo dir:
+### 12. Linbo :
+
+Sync linbo data:
 
    `# sophomorix-vampire --rsync-linbo  --path-oldserver /mnt`
 
+Reinstall linbo to update stuff:
+
+  `# apt-get --reinstall install linuxmuster-linbo7 linuxmuster-linbo-common7`
+
+### 13.  What else to do by hand
+
   * subnets.csv ???
-
-### 11.  What else to do by hand
-
   * add descriptions to projects
   * change role of devices
   * set quota
