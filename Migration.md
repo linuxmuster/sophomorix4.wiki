@@ -283,7 +283,6 @@ Reinstall linbo to update stuff:
 
 ### 13.  What else to do by hand
 
-  * subnets.csv ???
   * add descriptions to projects
   * change role of devices
   * set quota
