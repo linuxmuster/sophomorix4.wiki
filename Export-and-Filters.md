@@ -23,7 +23,7 @@ Umlaute NICHT mehr ersetzen!
 
 
 
-for exports see here:
+## For other exports see here:
 
 https://wiki.linuxmuster.net/archiv/dokumentation:sophomorix:schulverwaltungsprogramme
 
