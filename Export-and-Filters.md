@@ -1,5 +1,28 @@
 # Exports
 
+## Benzuerübernahme von LUSD
+
+An hessischen Schulen muss man einen Lehrer/Verwaltungsmenschen konsultieren, der einen Auszug aus der Lehrer- bzw. Schülerdatei erstellen (Excel-, oder Access-Tabelle) darf. Dieser Auszug sollte bei Lehrern wie folgt aussehen:
+
+Zuname;Vorname;Geburtsdatum;Loginname
+
+Die Tabelle der LehrerInnen muss noch um eine Spalte erweitert werden. Sie sieht dann wie folgt aus:
+
+lehrer;Zuname;Vorname;Geburtsdatum;Loginname
+
+<note>statt dem  Wort "lehrer" kan auch etwas anderes stehen !</note>
+
+Der Auszug für die Schüler sollte folgendes enthalten:
+
+Klassenname;Zuname;Vorname;Geburtsdatum
+
+Aus diesen Excel- Access-Tabellen generiert man Semikolon getrennte .csv-Dateien. 
+
+Umlaute NICHT mehr ersetzen!
+
+
+
+
 for exports see here:
 
 https://wiki.linuxmuster.net/archiv/dokumentation:sophomorix:schulverwaltungsprogramme
