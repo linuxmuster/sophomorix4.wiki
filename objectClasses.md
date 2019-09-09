@@ -30,7 +30,7 @@ To find out which sophomorixRole exist and which leads to a computer account see
 * For the school `<school>` they are prefixed with `<school>-`, to avoid name collisions with other schools.
 * For the `default-school` the prefix is omitted.
 
-### sophomorixType=extralass
+### sophomorixType=extraclass
 
 * These are additional classes imported from a `<school>.extraclasses.csv`-file . 
 
