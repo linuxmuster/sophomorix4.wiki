@@ -1,18 +1,19 @@
 # Filesystem Quota
 
-* Filesystem quota are set on SMB shares by the samba command `smbcquotas` (smb client quotas).
+* sophomorix users the samba command `smbcquotas` (smb client quotas) to set filesystem quota on SMB shares.
 * All values are Hard limits. The soft limit of the SMB share is 80% of the hard limit.
-* The Value of the calculation is saved in the multivalue attribute `sophomorixQuota` with one entry for each SMB-share:
-  `<sharename>:<value in MB>:<oldvalue in MB>:<status>:<comment>`
+* The Value of the calculation is saved at each user in the multivalue attribute `sophomorixQuota` with one entry for each SMB-share:
+  `<sharename>:<user individual value in MB>:<oldvalue in MB>:<status>:<comment>`
 
+  * `<user individual value in MB>` is an override value for each user. `---` means that the users quota is not individually set, but calculated from othe values.
   * The `<oldvalue in MB>` and `<status>` are used for internal sophomorix calculation and display (performance issues). 
   * If `<status>` is a number, it shows to which value (in bytes) the quota was succesfully set (i.e. it should reflect the current Hardlimit on this share)
+  * The `<comment>` can be used to describe the reason for an individual value 
 
 * The verbose calculation for a `<user>` can be seen with the command:
 
     `sophomorix-quota -iv -u <user>`
 * The name of the SMB-share must exist in the network. It does NOT have to be a school share. It can be any other share with working quota, i.e. a NAS device.
-
 
 
 # Cloud Quota
