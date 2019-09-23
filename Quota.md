@@ -13,6 +13,8 @@
 * The verbose calculation for a `<user>` can be seen with the command:
 
     `sophomorix-quota -iv -u <user>`
+* After changing a quota value, you must call `sophomorix-quota` to connect to the SMB-share and update the quota there.
+
 * The name of the SMB-share must exist in the network. It does NOT have to be a school share. It can be any other share with working quota, i.e. a NAS device.
 
 
