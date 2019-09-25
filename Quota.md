@@ -1,5 +1,6 @@
 # Filesystem Quota on SMB shares
 
+* Each share must be on a seperate ext4 filesystem with enabled quota
 * sophomorix users the samba command `smbcquotas` (smb client quotas) to set filesystem quota on SMB shares.
 * All values are Hard limits. The soft limit of the SMB share is 80% of the hard limit.
 * The Value of the calculation is saved at each user in the multivalue attribute `sophomorixQuota` with one entry for each SMB-share:
