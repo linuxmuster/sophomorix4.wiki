@@ -33,7 +33,8 @@ To find out which sophomorixRole exist and which leads to a computer account see
 
 ### sophomorixType=extraclass
 
-* These are additional classes imported from a `<school>.extraclasses.csv`-file . 
+* These are additional classes created with `sophomorix-extraclass` command.
+  * Users created in the extraclass have status `M` and are students.
 
 ### sophomorixType=teacherclass
 
