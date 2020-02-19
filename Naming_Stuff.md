@@ -32,7 +32,7 @@ Create them with `sohomorix-admin`.
 
 * **adminclass**: class/group from school administration software
 * **teacherclass**: the class/group of teachers
-* **extraclass**: class/group from `<school->extraclasses.csv`-files
+* **extraclass**: class/group created by command `sophomorix-extraclass`
 * **class**: umbrella term for **adminclass/teacherclass/extraclass** (used in loops, ... )
 
 ## Configuration File Naming
