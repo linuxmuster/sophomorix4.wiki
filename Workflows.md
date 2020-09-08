@@ -4,6 +4,9 @@ The figure below shows the user workflow (since 13.1.2017)
 
 ![Workflow](https://github.com/linuxmuster/sophomorix4/blob/bionic/development/workflow.png)
 
+## Step 0) Export the list of students using you School Administration Software (Schulverwaltungsprogramm)
+* Do NOT edit or modify the exported file!!! 
+
 ## Step 1A) Bring your file on the server (Cyan in the figure)
 
 There are 3 diffent ways (from top down in the figure)
