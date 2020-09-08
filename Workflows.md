@@ -7,7 +7,7 @@ The figure below shows the user workflow (since 13.1.2017)
 ## Step 0) Export the list of students using you School Administration Software (Schulverwaltungsprogramm)
 * Do NOT edit or modify the exported file!!! 
 
-## Step 1A) Bring your file on the server (Cyan in the figure)
+## Step 1A) Bring your file on the server (Cyan in the figure) and 
 
 There are 3 diffent ways (from top down in the figure)
 
@@ -22,17 +22,21 @@ There are 3 diffent ways (from top down in the figure)
     * NO modifications of file-lines
     * No encoding change
   * Temporary save the file 
-  * Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
+ 
 2. Upload with Webui
 * Temporary save the file 
-* Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
+
 3. Linux CLI
 * Copy the file temporary on the server (i.e. using scp)
-* Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
+
    
 Now you have the registered file on the server.
 
 ## Step 1B) Register the file (Magenta in the figure)
+
+* Register the file with `sophomorix-newfile schule.students.csv` (see next step 1B)
+
+Now you have the registered file on the server (UTF8 encoded).
 
 ## Step 2) Check the registered files (Dark Green in the figure)
 
