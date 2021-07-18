@@ -18,3 +18,12 @@ This uses the LDAP-Filter (givenName=Mai*) and displays the attributes sn and gi
 
 The output displays which ldbsearch options are used. You can see that the password to connect to samba is read from a file on the server.
 
+## ldbsearch to access data not eccessible over LDAP
+
+Some attributes are not accesible over the network via LDAP protocol (unicodePwd, supplementalCredentials, ...).
+
+But you can access them with ldbsearch directly in the database file:
+
+`ldbsearch --url /var/lib/samba/private/sam.ldb sAMAccountName=<user> sn unicodePwd`
+
+... returns the unicodePwd of user <user>
