@@ -14,7 +14,7 @@ If you are working on the server it is a good start to use the wrapper sophomori
 
 `sophomorix-ldbsearch "(givenName=Mai*)" sn givenName`
 
-This uses the LDAP-Filter (givenName=Mai*) and displays the attributes sn and givenName
+This uses the LDAP-Filter `(givenName=Mai*)` and displays the attributes `sn` and `givenName`
 
 The output displays which ldbsearch options are used. You can see that the password to connect to samba is read from a file on the server.
 
@@ -26,4 +26,4 @@ But you can access them with ldbsearch directly in the database file:
 
 `ldbsearch --url /var/lib/samba/private/sam.ldb sAMAccountName=<user> sn unicodePwd`
 
-... returns the unicodePwd of user <user>
+... returns the unicodePwd of user `<user>`
