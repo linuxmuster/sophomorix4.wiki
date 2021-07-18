@@ -11,6 +11,9 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 4. Das sophomorix Schema: [The linuxmuster.sophomorix Schema](https://github.com/linuxmuster/sophomorix4/wiki/Schema)
 
 
+**To find out about the AD structure**
+
+1. [apachedirectorystudio](https://github.com/linuxmuster/sophomorix4/wiki/apachedirectorystudio) and ldbsearch
 
 
 
