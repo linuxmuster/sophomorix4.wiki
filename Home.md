@@ -13,7 +13,7 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 **To find out about the AD structure**
 
-1. [apachedirectorystudio](https://github.com/linuxmuster/sophomorix4/wiki/apachedirectorystudio) and ldbsearch
+1. [apachedirectorystudio](https://github.com/linuxmuster/sophomorix4/wiki/apachedirectorystudio) and [ldbsearch](https://github.com/linuxmuster/sophomorix4/wiki/ldbsearch)
 
 
 
