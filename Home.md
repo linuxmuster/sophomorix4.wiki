@@ -15,6 +15,7 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 1. [apachedirectorystudio](https://github.com/linuxmuster/sophomorix4/wiki/apachedirectorystudio) and [ldbsearch](https://github.com/linuxmuster/sophomorix4/wiki/ldbsearch)
 
+2. [Bind users](https://github.com/linuxmuster/sophomorix4/wiki/bindusers) for moodle, nextcloud, ... 
 
 
 
