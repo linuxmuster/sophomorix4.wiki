@@ -17,5 +17,6 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 2. [Bind users](https://github.com/linuxmuster/sophomorix4/wiki/bindusers) for moodle, nextcloud, ... 
 
+**Group Policy Objects GPO (Gruppenrichtlinien)**
 
-
+[GPOs](https://github.com/linuxmuster/sophomorix4/wiki/gpos)
