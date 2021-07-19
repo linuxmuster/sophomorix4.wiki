@@ -19,14 +19,28 @@ Zweites Fenster: Authentifizierung
 1. Passwort aus /etc/linuxmuster/.secret/administrator
 1. Authentifizierung prüfen (evtl. Zertifikat annehmen)
 
-## Suchen
-Zu jedem Server können suchen definiert werden. Dazu geht man mit der rechten Maustaste auf Suchen -> Neu ->  Neue Suche ...
+## Suchen im AD
+Zu jedem Server können Suchen definiert werden. 
+Dazu geht man im LDAP-Browser-Bereich mit der rechten Maustaste auf Suchen -> Neu ->  Neue Suche ...
 
-Um einen Überblich zu bekommen kann man nach der User-Rolle (sophomorixRole) bzw. Gruppen-Typ (sophomorixType) suchen.
+Und ergänzt folgende Werte:
+* Name der Suche: <irgendwas>
+* Suchbasis: `DC=<example>. DC=<com>`
+  * Dazu passen weiter unten: Umfang -> Gesamten Teilbaum
+
+* Filter
+  * (sophomorixRole=student)  findet alle Schüler
+  * (sophomorixType=adminclass)findet alle Klassen aus students.csv
+  * (sophomorixSchoolname=default-school) findet alle Objekte der Schule default-school
+
+
+Um einen Überblick zu bekommen kann man nach der User-Rolle (sophomorixRole) bzw. Gruppen-Typ (sophomorixType) suchen.
 
 Um einen Überblick der Rollen in sophomorix zu bekommen nutzt man:
 
 `sophomorix-samba --show-roletype`
 
+## Veränderungen am AD
 
+Man sollte nichts verändern/löschen, da z.B. bei Löschen eines Users u.a. auch das HOME entfernt und logfiles geschrieben werden.
 
