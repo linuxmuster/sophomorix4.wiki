@@ -1,4 +1,4 @@
-# apachedirectorystudio
+# Apache Directory Studio
 
 ## Neue Verbindung anlegen
 
