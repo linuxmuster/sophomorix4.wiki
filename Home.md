@@ -11,9 +11,11 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 4. Das sophomorix Schema: [The linuxmuster.sophomorix Schema](https://github.com/linuxmuster/sophomorix4/wiki/Schema)
 
 
-**To find out about the AD structure**
+**DIT and AD structure**
 
-1. [apachedirectorystudio](https://github.com/linuxmuster/sophomorix4/wiki/apachedirectorystudio) and [ldbsearch](https://github.com/linuxmuster/sophomorix4/wiki/ldbsearch)
+1. Browsing the DIT of the AD: [apachedirectorystudio](https://github.com/linuxmuster/sophomorix4/wiki/apachedirectorystudio) 
+
+2. Searching for data in AD [ldbsearch](https://github.com/linuxmuster/sophomorix4/wiki/ldbsearch) and [sophomorix-query](https://github.com/linuxmuster/sophomorix4/wiki/sophomorix-query)
 
 2. [Bind users](https://github.com/linuxmuster/sophomorix4/wiki/bindusers) for moodle, nextcloud, ... 
 
