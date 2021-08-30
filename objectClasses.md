@@ -29,7 +29,7 @@ To find out which sophomorixRole exist and which leads to a computer account see
 * The groupname ist the first field of the `<school>.students.csv`-file
 * For the school `<school>` they are prefixed with `<school>-`, to avoid name collisions with other schools.
 * For the `default-school` the prefix is omitted.
-* The status of classes can be: P=Permanent (deletable by --kill only), L=Locked (deletable if empty by commands)
+* The status of classes can be: P=Permanent (deletable by --kill only), M=Managed (deletable if empty by sophomorix-class commands)
 
 ### sophomorixType=extraclass
 
