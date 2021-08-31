@@ -2,6 +2,8 @@
 
 ## Benutzerübernahme von ASV-BW
 
+See: https://asv.kultus-bw.de/site/pbs-bw-new/get/documents/KULTUS.Dachmandant/KULTUS/Projekte/asv-bw/ASV_Hilfe/06_typische_ablaeufe.html
+
 ... to be done
 
 ## Benutzerübernahme von LUSD
