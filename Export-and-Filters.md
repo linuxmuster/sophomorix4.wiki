@@ -4,7 +4,7 @@
 
 See: https://asv.kultus-bw.de/site/pbs-bw-new/get/documents/KULTUS.Dachmandant/KULTUS/Projekte/asv-bw/ASV_Hilfe/06_typische_ablaeufe.html
 
-... to be done
+And: https://ask.linuxmuster.net/t/asv-bw-exportformat-fuer-schuelerdaten/6125/10
 
 ## Benutzerübernahme von LUSD
 
@@ -51,6 +51,8 @@ The filter is called instead of a copy command.
 
 
 ## ASV-BW filter
+
+The ASV-BW Filter will order the colums according to the headers in the exported file.
 
 Testing the filter:
 
