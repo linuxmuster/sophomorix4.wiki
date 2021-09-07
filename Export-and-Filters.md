@@ -48,6 +48,28 @@ A script usable in sophomorix must have the following properties:
 
 The filter is called instead of a copy command.
 
+
+
+## ASV-BW filter
+
+Testing the filter:
+
+`/usr/share/sophomorix/filter/asv-csv.filter /path/to/file /path/to/output/file`
+
+
+
+To use the ASV-BW filter, that is included in sophomorix (=>3.81.9-1), do the following:
+
+```INI
+  [userfile.students.csv]
+          FILTERSCRIPT=/usr/share/sophomorix/filter/asv-csv.filter
+```
+sophomorix-newfile will use this filter the next time.
+
+
+
+## Atlantis filter
+
 To use the Atlantis filter, that is included in sophomorix, do the following:
 
 ```INI
