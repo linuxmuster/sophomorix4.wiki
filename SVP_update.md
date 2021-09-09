@@ -14,7 +14,7 @@ We assume:
 * most students have the same surname (sn), given name (givenName) and birthday.
 * some students have typos in sn,givenName,birthday
 * students may be in another class (new school year)
-* If your new SVP is ASV-BW, you should consider the sophomorix filter for asv-bw 
+* If your new SVP is ASV-BW, you should consider the sophomorix [filter for asv-bw](https://github.com/linuxmuster/sophomorix4/wiki/Export-and-Filters/wiki/exports_and)
 
 
 This is the recommended way to upgrade:
