@@ -72,11 +72,17 @@ This is the recommended way to upgrade:
 
    `sophomorix-update`
 
-6. Add the new users:
+7.   And again to also update the ID:
+
+   `sophomorix-check`
+
+   `sophomorix-update`
+
+8. Add the new users:
 
    `sophomorix-add`
 
-7. It is recommended NOT to delete users right after the SVP update.
+9. It is recommended NOT to delete users right after the SVP update.
    Just wait a few weeks to make sure all users have a usable account.
 
 
