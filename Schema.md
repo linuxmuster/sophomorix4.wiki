@@ -36,9 +36,9 @@ The schema has some unused attributes, that can be used for upcoming stuff.
   * sophomorixCustomMulti5  (MultiValue)      
   ### For use by sophomorix/linuxmuster developers ONLY:
   * sophomorixIntrinsic1  (SingleValue)
-    * Used for Nextcloud home                                        
+    * Used for NextCloud home                                        
   * sophomorixIntrinsic2  (SingleValue)  
-    * private Email Adresse (i. e. used for passwort reset mail address)                    
+    * Private email address (i. e. used for passwort reset mail address)                    
   * sophomorixIntrinsic3  (SingleValue)                                          
   * sophomorixIntrinsic4  (SingleValue)                                          
   * sophomorixIntrinsic5  (SingleValue)                                          
