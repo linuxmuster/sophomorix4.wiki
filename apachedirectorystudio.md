@@ -28,14 +28,14 @@ Und ergänzt folgende Werte:
 * Name der Suche: <irgendwas>
 * Verbindung: <Verbindung auswählen aus vorhandenen Verbindungen>
 * Suchbasis: `DC=<example>. DC=<com>`
-  * Dazu passen weiter unten: Umfang -> Gesamten Teilbaum
+  * Um den ganzen Baum ab der Suchbasis zu durchsuchen: Umfang -> Gesamten Teilbaum
 * Filter (Beispiele)
   * (sophomorixRole=student)  findet alle Schüler
-  * (&(sophomorixHidden=FALSE)(sophomorixType=adminclass)) findet alle nichtversteckte Klassen aus students.csv
+  * (&(sophomorixHidden=FALSE)(sophomorixType=adminclass)) findet alle nichtversteckte Klassen
   * (sophomorixSchoolname=default-school) findet alle Objekte der Schule default-school
 
 
-Um einen Überblick zu bekommen kann man nach der User-Rolle (sophomorixRole) bzw. Gruppen-Typ (sophomorixType) suchen.
+Wichtige Attribute für eine Suchanfrage sind die User-Rolle (sophomorixRole) bzw. Gruppen-Typ (sophomorixType).
 
 Um einen Überblick der Rollen in sophomorix zu bekommen nutzt man:
 
