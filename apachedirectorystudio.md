@@ -9,6 +9,7 @@ Erstes Fenster: Netzwerk-Parameter
 
 1. Verbindungsname eingeben: linuxmuster
 1. DNS-Name des Servers angeben (bzw. localhost bei ssh-tunnel und  port forwarding)
+1. Port: 636 (bei port-Weiterleitungen entsprechend angepasst)
 1. SSL Verschlüsselung (`ldaps://`) benutzen
 1. Entscheiden, ob man nur Lesezugriff möchte (**empfohlen!**)
 1. Netzwerkparameter überprüfen: Die Verbindung wurde erfolgreich aufgebaut
@@ -21,14 +22,14 @@ Zweites Fenster: Authentifizierung
 
 ## Suchen im AD
 Zu jedem Server können Suchen definiert werden. 
-Dazu geht man im LDAP-Browser-Bereich mit der rechten Maustaste auf Suchen -> Neu ->  Neue Suche ...
+Dazu geht man im LDAP-Browser-Anzeigebereich mit der rechten Maustaste auf Suchen -> Neu ->  Neue Suche ...
 
 Und ergänzt folgende Werte:
 * Name der Suche: <irgendwas>
+* Verbindung: <Verbindung auswählen aus vorhandenen Verbindungen>
 * Suchbasis: `DC=<example>. DC=<com>`
   * Dazu passen weiter unten: Umfang -> Gesamten Teilbaum
-
-* Filter
+* Filter (Beispiele)
   * (sophomorixRole=student)  findet alle Schüler
   * (sophomorixType=adminclass)findet alle Klassen aus students.csv
   * (sophomorixSchoolname=default-school) findet alle Objekte der Schule default-school
