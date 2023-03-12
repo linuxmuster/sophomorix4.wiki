@@ -6,6 +6,8 @@ See: https://asv.kultus-bw.de/site/pbs-bw-new/get/documents/KULTUS.Dachmandant/K
 
 And: https://ask.linuxmuster.net/t/asv-bw-exportformat-fuer-schuelerdaten/6125/10
 
+See the ASV-BW filter section below
+
 ## Benutzerübernahme von LUSD
 
 An hessischen Schulen muss man einen Lehrer/Verwaltungsmenschen konsultieren, der einen Auszug aus der Lehrer- bzw. Schülerdatei erstellen (Excel-, oder Access-Tabelle) darf. Dieser Auszug sollte bei Lehrern wie folgt aussehen:
@@ -41,7 +43,7 @@ A filter script usable in sophomorix must have the following properties:
 
 * It must be executable
 * I muste be called with a path without whitespace on the server
-* It must accept and use at least the following 2 Parameters
+* It must accept and use at least the parameters SOURCE and TARGET
   * Example: /path/to/script --opt1 <para1> ... SOURCE TARGET
     * SOURCE: absolut path of input file
     * TARGET: absolut path of output file
