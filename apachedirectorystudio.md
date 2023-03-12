@@ -31,7 +31,7 @@ Und ergänzt folgende Werte:
   * Dazu passen weiter unten: Umfang -> Gesamten Teilbaum
 * Filter (Beispiele)
   * (sophomorixRole=student)  findet alle Schüler
-  * (sophomorixType=adminclass)findet alle Klassen aus students.csv
+  * (&(sophomorixHidden=FALSE)(sophomorixType=adminclass)) findet alle nichtversteckte Klassen aus students.csv
   * (sophomorixSchoolname=default-school) findet alle Objekte der Schule default-school
 
 
@@ -45,3 +45,14 @@ Um einen Überblick der Rollen in sophomorix zu bekommen nutzt man:
 
 Man sollte nichts verändern/löschen, da z.B. bei Löschen eines Users u.a. auch das HOME entfernt und logfiles geschrieben werden.
 
+## Übungen
+
+### Übung 1
+
+Legen sie mit apachedirectorystudio eine Verbindung an, die nur lesbaren Zugriff erlaugt.
+
+### Übung 2
+
+Legen Sie einen Suchfilter an, der alle nichtversteckten Klassen anzeigt. Prüfen si ihren Filter, indem sie die Attribute cn und sophomorixHidden anzeigen lassen.
+
+Verstecken Sie eine Klasse und suchen sie erneut. Wird die Klasse tatsählich nicht mehr gefunden?
