@@ -49,10 +49,11 @@ Man sollte nichts verändern/löschen, da z.B. bei Löschen eines Users u.a. auc
 
 ### Übung 1
 
-Legen sie mit apachedirectorystudio eine Verbindung an, die nur lesbaren Zugriff erlaugt.
+Legen sie mit apachedirectorystudio eine Verbindung an, die nur lesbaren Zugriff erlaubt.
 
 ### Übung 2
 
-Legen Sie einen Suchfilter an, der alle nichtversteckten Klassen anzeigt. Prüfen si ihren Filter, indem sie die Attribute cn und sophomorixHidden anzeigen lassen.
+Legen Sie einen Suchfilter an, der alle nichtversteckten Klassen anzeigt.
+Prüfen Sie ihren Filter, indem Sie als Suchergebnis die Attribute cn und sophomorixHidden anzeigen lassen.
 
-Verstecken Sie eine Klasse und suchen sie erneut. Wird die Klasse tatsählich nicht mehr gefunden?
+Verstecken Sie eine Klasse und suchen sie erneut. Wird die Klasse tatsächlich nicht mehr gefunden?
