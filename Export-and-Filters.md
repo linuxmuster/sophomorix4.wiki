@@ -1,4 +1,4 @@
-# Exports
+1# Exports
 
 ## Benutzerübernahme von ASV-BW
 
@@ -37,11 +37,11 @@ https://wiki.linuxmuster.net/archiv/dokumentation:sophomorix:schulverwaltungspro
 
 Filters are executable scripts, that are used not only to copy an import file, but modify it.
 
-A script usable in sophomorix must have the following properties:
+A filter script usable in sophomorix must have the following properties:
 
-* They are executable
-* They can be called witha a path without whitespace on the server
-* They accept and use 2 Parameters
+* It must be executable
+* I muste be called with a path without whitespace on the server
+* It must accept and use at least the following 2 Parameters
   * Example: /path/to/script --opt1 <para1> ... SOURCE TARGET
     * SOURCE: absolut path of input file
     * TARGET: absolut path of output file
@@ -68,7 +68,7 @@ To use the ASV-BW filter, that is included in sophomorix (=>3.81.9-1), do the fo
 ```
 sophomorix-newfile will use this filter the next time.
 
-
+Warning: The script /usr/share/sophomorix/filter/asv-csv.filter is part of the sophomorix4 package and is overwritten on package updates. If you need to modify it. If you have suggestions or improvement create an issue on github. 
 
 ## Atlantis filter
 
