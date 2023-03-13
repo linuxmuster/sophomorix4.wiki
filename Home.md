@@ -10,7 +10,7 @@ This is the developer documentation of [sophomorix4](https://github.com/linuxmus
 
 4. Das sophomorix Schema: [The linuxmuster.sophomorix Schema](https://github.com/linuxmuster/sophomorix4/wiki/Schema)
 
-5. Benutzerverwaltung - der große Überblick über das gesamte [Overview Usermanagement](https://github.com/linuxmuster/sophomorix4/wiki/overview_usermanagement)
+5. Benutzerverwaltung - der große Überblick über das gesamte linuxmuster.net-Schulnetz[Overview Usermanagement](https://github.com/linuxmuster/sophomorix4/wiki/overview_usermanagement)
 
 **DIT and AD structure**
 
