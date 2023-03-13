@@ -46,5 +46,10 @@ Innerhalb der Schule nutzen bei linuxmuster.net folgende Dienste das AD via LDAP
   * nur ein paar User werden gebraucht (nur die Klasse mit den Tablets und ihre Lehrer)
   * Datenschutzbedenken (MDM auf außereuropäischen Servern)
   * kein LDAP Zugriff möglich (z.B. Belwue Mail)
+    * bzw. 
   * schnelles Löschen von usern erforderlich (Digitales Tagebuch)
   * ...
+### Beispiele
+  * Webuntis - Digitales Tagebuch
+  * Mail
+  * MDM (Mobile Device Management)
