@@ -1,4 +1,4 @@
-# Überblick Bnutzermanagement einer (oder mehrerer) Schulen mit linuxmuster.net
+# Überblick Benutzermanagement einer (oder mehrerer) Schulen mit linuxmuster.net
 
 Der abgebildete Workfow beinhaltet den Workflow eines linuxmuster.net Servers, wie  hier dargestellt: https://github.com/linuxmuster/sophomorix4/wiki/Workflows
 
