@@ -41,9 +41,9 @@ Um einen Überblick der Rollen in sophomorix zu bekommen nutzt man:
 
 `sophomorix-samba --show-roletype`
 
-## Veränderungen am AD
+## Änderungen am AD
 
-Man sollte nichts verändern/löschen, da z.B. bei Löschen eines Users u.a. auch das HOME entfernt und logfiles geschrieben werden.
+Man sollte hier keine Benutzer/Gruppen/... verändern/löschen, da z.B. beim korrekten Löschen eines Users u.a. auch dessen HOME entfernt, logfiles geschrieben, ... werden müssen.
 
 ## Übungen
 
