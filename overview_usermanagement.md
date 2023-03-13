@@ -28,12 +28,23 @@ Innerhalb der Schule nutzen bei linuxmuster.net folgende Dienste das AD via LDAP
   * Nextcloud-Server
     * Benutzer aus dem AD via LDAP holen
     * Gruppen:
-      * Möglichkeit A: Gruppen aus dem AD holen
+      * Möglichkeit A: Gruppen via LDAP aus dem AD holen
+        * Viele Gruppen sind schon vorhanden
       * Möglichkeit B: Nextcloud Circles nutzen (Eigene Gruppen in Nextcloud: personal, public, closed, secret)
-      * Möglichkeit C: Mischen von A und B nicht empfohlen
+        * erweiterte Möglichkeiten innerhalb NextCloud
+      * Möglichkeit C: Mischen von A und B ist möglich, aber nicht empfohlen
   * Dokuwiki/OpenSchulportfolio
       * Benutzer aus AD via LDAP holen
-      * Gruppe der Administratoren auf dem Dokuwikiserver erstellen
+      * Gruppe der Dokuwiki-Administratoren auf dem Dokuwikiserver erstellen und managen
   * Moodle-Lernplattform
       * Benutzer holen, E-Mail ergänzen durch Schüler (Bestätigung erforderlich)
-      * Kurse (Gruppen) per Einladung, oder Zusammenklicken
+      * Kurse (Gruppen) per Einladung (Schlüssel), oder Zusammenklicken durch Lehrperson
+  * ...
+
+## Server OHNE Nutzung des AD via LDAP:
+### Wann ist das sinvoll?
+  * nur ein paar User werden gebraucht (nur die Klasse mit den Tablets und ihre Lehrer)
+  * Datenschutzbedenken (MDM auf außereuropäischen Servern)
+  * kein LDAP Zugriff möglich (z.B. Belwue Mail)
+  * schnelles Löschen von usern erforderlich (Digitales Tagebuch)
+  * ...
