@@ -22,17 +22,17 @@ Innerhalb der Schule nutzen bei linuxmuster.net folgende Dienste das AD via LDAP
 ### Voraussetzungen
   * Der zugreifende Server ist vertrauenswürdig
   * Es ist ein spezieller Zugriffs-Benutzer angelegt https://github.com/linuxmuster/sophomorix4/wiki/bindusers  
-  * Port ist in der Firewall offen (Zugriff von außen)
+  * Port für LDAP ist in der Firewall offen (Zugriff von außen)
 
 ### Beispiele
   * Nextcloud-Server
-    * Benutzer via LDAP holen
+    * Benutzer aus dem AD via LDAP holen
     * Gruppen:
       * Möglichkeit A: Gruppen aus dem AD holen
       * Möglichkeit B: Nextcloud Circles nutzen (Eigene Gruppen in Nextcloud: personal, public, closed, secret)
       * Möglichkeit C: Mischen von A und B nicht empfohlen
   * Dokuwiki/OpenSchulportfolio
-      * Benutzer via LDAP holen
+      * Benutzer aus AD via LDAP holen
       * Gruppe der Administratoren auf dem Dokuwikiserver erstellen
   * Moodle-Lernplattform
       * Benutzer holen, E-Mail ergänzen durch Schüler (Bestätigung erforderlich)
