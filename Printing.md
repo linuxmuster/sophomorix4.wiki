@@ -5,6 +5,15 @@ Printouts that should look pretty are created with LaTeX:
 * latex -> dvips ->  ps2pdf (default)
 * pdflatex
 
+## Create Welcome A4 printouts for new teachers
+
+  * `sophomorix-print --one-per-page -u <login> --caller-copy <user_that_receives_pdf>`
+    * `<login>` is the new teacher
+    * `<user_that_receives_pdf>` is most likely you, that want the pdf
+      * You find the pdf in your HOME under the folder sophomorix-print-data
+  * You can configure your prints with the PRINT parameters in `school.conf` 
+    * See: https://github.com/linuxmuster/sophomorix4/blob/bionic/sophomorix-samba/config-devel/master/school.conf.master
+
 ## LaTeX Templates
 
 You find the templates here:
