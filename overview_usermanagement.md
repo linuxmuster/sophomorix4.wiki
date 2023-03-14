@@ -7,7 +7,7 @@ Der abgebildete Workfow beinhaltet den Workflow eines linuxmuster.net Servers, w
 ## Befüllen des AD
 
 1. Aus dem Schulverwaltungsprogramm werden die aktiven SchülerInnen mit Namen, Geburtstdatum, Klasse exportiert.
-2. Mit sophomorix-Behehlen (Konsole oder über die Webui) werden diese <schule.>students.csv importiert/synchronisiert
+2. Mit sophomorix-Behehlen (Konsole oder über die Webui) wird diese <schule.>students.csv-Datei importiert/synchronisiert
 3. Zusätzliche Dateien <schule.>teacher.csv  bzw. <schule.>extrastudents.csv (für Sekretariat, Hausmeister, ...) ergänzen Benutzer
 
 ## Nutzen des AD innerhalb einer linuxmuster.net-Schule
