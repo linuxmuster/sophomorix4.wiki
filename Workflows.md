@@ -64,11 +64,11 @@ This is done with the following commands:
 
 # Workflow of user status
 
-The following user statii exist:
+The following user status exist:
 
 ![Worflow](https://github.com/linuxmuster/sophomorix4/blob/bionic/development/user-workflow.png)
 
-## Automatic statii 
+## Automatic status
 
 are handled by `sophomorix-add`  and `sophomorix-update` (Yellow arrows):
 
@@ -100,9 +100,9 @@ A user that is not anymore in files/`–injectline` and has the status T will be
 
   **Status A**
 
-Reemerging users ar activated to status A.
+Reemerging users are activated to status A.
 
-## Manual statii 
+## Manual status
 
 are handled by `sophomorix-user` (Cyan arrows):
 
