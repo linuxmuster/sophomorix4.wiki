@@ -15,6 +15,7 @@ Der abgebildete Workfow beinhaltet den Workflow eines linuxmuster.net Servers, w
 Innerhalb der Schule nutzen bei linuxmuster.net folgende Dienste das AD via LDAP:
   * Samba Fileserver (Zugriffe auf Home-Verzeichnis, Tausch-Verzeichnisse, ...)
   * OPNSense Firewall (Administrationsgruppen: `<schule->internet`, <schule->wifi)
+  * Schulkonsole
   * Optional Print Server (Administrationsgruppen `<schule->printing`, `<schule>`)
   * Optional LDAP-Browser z.B. https://github.com/linuxmuster/sophomorix4/wiki/apachedirectorystudio
 
