@@ -1,8 +1,12 @@
 # Workflow of synchronisation user files
 
-The figure below shows the user workflow (since 13.1.2017) 
+The figure below shows the user workflow (since 13.1.2017):
 
 ![Workflow](https://github.com/linuxmuster/sophomorix4/blob/bionic/development/workflow.png)
+
+And the complete workflow with services using AD:
+
+![Workflow](https://github.com/linuxmuster/sophomorix4/blob/bionic/development/workflow_complete.png)
 
 ## Step 0) Export the list of students using you School Administration Software (Schulverwaltungsprogramm)
 * Do NOT edit or modify the exported file!!! 
